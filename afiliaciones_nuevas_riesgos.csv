@@ -1,0 +1,501 @@
+id_afiliacion,nombre_comercial,ruc,tipo_ruc,razon_social,correo,domicilio_fiscal,domicilio_comercial,telefono,canal_ventas,vendedor,codigo_vendedor
+AFF00001,Digital Perez,20172117550,RUC20,Digital Perez S.A.C.,luis.torres@corp.com,"Av. Brasil 959, Arequipa","Av. Benavides 669, Lima",971422713,Referido,Sofia Rojas,VEN6635
+AFF00002,Servicios Perez,20204190268,RUC20,Servicios Perez S.A.C.,camila.diaz@hotmail.com,"Av. Universitaria 263, Arequipa","Av. Javier Prado 878, Trujillo",948136760,Marketplace,Pedro Morales,VEN3803
+AFF00003,Distribuidora Castro,20713965687,RUC20,Distribuidora Castro S.A.C.,sofia.silva@empresa.pe,"Av. Javier Prado 532, Piura","Av. Colonial 535, Chiclayo",948611757,Call Center,Ana Gutierrez,VEN7543
+AFF00004,Logistica Rojas,15295001674,RUC15,Logistica Rojas S.A.C.,luis.castro@empresa.pe,"Av. Arequipa 334, Chiclayo","Av. Universitaria 796, Lima",921077975,Fuerza de ventas,Jorge Diaz,VEN5889
+AFF00005,Tecnologia Torres,20513199954,RUC20,Tecnologia Torres S.A.C.,maria.mendoza@gmail.com,"Av. Brasil 261, Lima","Av. Benavides 241, Piura",971452842,Alianza Bancaria,Camila Mendoza,VEN4295
+AFF00006,Servicios Morales,20396451235,RUC20,Servicios Morales S.A.C.,sofia.diaz@gmail.com,"Av. Brasil 238, Lima","Av. Colonial 245, Piura",926219547,Evento Comercial,Sofia Perez,VEN7669
+AFF00007,Soluciones Torres,10063480660,RUC10,Soluciones Torres S.A.C.,diego.gutierrez@corp.com,"Av. Benavides 387, Cusco","Av. La Marina 670, Cusco",929485098,Fuerza de ventas,Maria Torres,VEN4872
+AFF00008,Soluciones Ramirez,10448910397,RUC10,Soluciones Ramirez S.A.C.,valeria.castro@hotmail.com,"Av. Arequipa 224, Chiclayo","Av. Colonial 217, Lima",955819015,Marketplace,Paula Rodriguez,VEN4853
+AFF00009,Tecnologia Castro,15182564559,RUC15,Tecnologia Castro S.A.C.,pedro.sanchez@hotmail.com,"Av. Universitaria 1036, Trujillo","Av. Javier Prado 119, Cusco",965055130,Web,Diego Torres,VEN7054
+AFF00010,Servicios Mendoza,15187696082,RUC15,Servicios Mendoza S.A.C.,maria.mendoza@gmail.com,"Av. La Marina 657, Trujillo","Av. Brasil 802, Arequipa",968529068,Fuerza de ventas,Jose Ramirez,VEN1058
+AFF00011,Distribuidora Diaz,15762754008,RUC15,Distribuidora Diaz S.A.C.,jose.rojas@corp.com,"Av. La Marina 980, Arequipa","Av. Arequipa 731, Trujillo",987882217,Evento Comercial,Ana Silva,VEN7658
+AFF00012,Importaciones Gutierrez,20792171419,RUC20,Importaciones Gutierrez S.A.C.,daniela.gutierrez@gmail.com,"Av. Angamos 179, Cusco","Av. Brasil 508, Cusco",938826320,Evento Comercial,Sofia Ramirez,VEN5573
+AFF00013,Inversiones Flores,15639591919,RUC15,Inversiones Flores S.A.C.,miguel.perez@empresa.pe,"Av. Angamos 1147, Lima","Av. Angamos 489, Trujillo",904586971,Call Center,Maria Diaz,VEN2146
+AFF00014,Inversiones Sanchez,20966195636,RUC20,Inversiones Sanchez S.A.C.,jose.torres@hotmail.com,"Av. Universitaria 931, Piura","Av. Arequipa 722, Trujillo",927634657,Evento Comercial,Daniela Sanchez,VEN3780
+AFF00015,Digital Silva,20056387621,RUC20,Digital Silva S.A.C.,carlos.perez@gmail.com,"Av. Benavides 948, Chiclayo","Av. Brasil 886, Cusco",931688872,Evento Comercial,Sofia Vargas,VEN9486
+AFF00016,Retail Vargas,15028486959,RUC15,Retail Vargas S.A.C.,fernando.diaz@hotmail.com,"Av. Benavides 1021, Trujillo","Av. Brasil 667, Piura",942472380,Web,Daniela Silva,VEN4788
+AFF00017,Comercial Flores,15670454249,RUC15,Comercial Flores S.A.C.,carlos.silva@empresa.pe,"Av. Angamos 958, Piura","Av. Brasil 1099, Arequipa",924367789,Alianza Bancaria,Jorge Vargas,VEN9751
+AFF00018,Inversiones Ramirez,10956048123,RUC10,Inversiones Ramirez S.A.C.,fernando.flores@negocio.pe,"Av. Universitaria 267, Cusco","Av. Arequipa 206, Trujillo",920900286,Web,Diego Gutierrez,VEN3068
+AFF00019,Comercial Mendoza,15652671671,RUC15,Comercial Mendoza S.A.C.,lucia.ramirez@empresa.pe,"Av. Angamos 912, Chiclayo","Av. Brasil 255, Piura",966178619,Evento Comercial,Maria Diaz,VEN1672
+AFF00020,Importaciones Morales,15560604443,RUC15,Importaciones Morales S.A.C.,fernando.morales@corp.com,"Av. Universitaria 1090, Cusco","Av. Angamos 649, Trujillo",988082463,Fuerza de ventas,Jose Castro,VEN9098
+AFF00021,Retail Gutierrez,15127387209,RUC15,Retail Gutierrez S.A.C.,luis.torres@hotmail.com,"Av. Benavides 1105, Cusco","Av. Arequipa 290, Trujillo",926354547,Referido,Daniela Vargas,VEN6764
+AFF00022,Soluciones Ramirez,20432737961,RUC20,Soluciones Ramirez S.A.C.,paula.ramirez@hotmail.com,"Av. Colonial 467, Trujillo","Av. Arequipa 1193, Arequipa",929561848,Alianza Bancaria,Valeria Gomez,VEN5658
+AFF00023,Digital Ramirez,15439281045,RUC15,Digital Ramirez S.A.C.,ana.rodriguez@gmail.com,"Av. Brasil 342, Piura","Av. Angamos 562, Piura",939254509,Fuerza de ventas,Jose Gutierrez,VEN4404
+AFF00024,Logistica Gomez,20261100452,RUC20,Logistica Gomez S.A.C.,sofia.ramirez@hotmail.com,"Av. Universitaria 505, Cusco","Av. Javier Prado 560, Chiclayo",912107589,Call Center,Valeria Morales,VEN3037
+AFF00025,Digital Diaz,15669540043,RUC15,Digital Diaz S.A.C.,miguel.perez@gmail.com,"Av. Universitaria 182, Arequipa","Av. Benavides 1162, Chiclayo",942948944,Referido,Luis Torres,VEN2713
+AFF00026,Retail Vargas,10362985433,RUC10,Retail Vargas S.A.C.,jorge.silva@negocio.pe,"Av. Arequipa 484, Piura","Av. Colonial 1120, Chiclayo",940212840,Marketplace,Carlos Sanchez,VEN4920
+AFF00027,Tecnologia Castro,20155099418,RUC20,Tecnologia Castro S.A.C.,paula.mendoza@negocio.pe,"Av. Benavides 599, Cusco","Av. La Marina 885, Arequipa",995882749,Alianza Bancaria,Valeria Rojas,VEN5377
+AFF00028,Soluciones Morales,10225941535,RUC10,Soluciones Morales S.A.C.,jorge.vargas@hotmail.com,"Av. Angamos 578, Cusco","Av. Arequipa 751, Chiclayo",949397619,Web,Diego Silva,VEN9229
+AFF00029,Digital Morales,20318090189,RUC20,Digital Morales S.A.C.,luis.vargas@negocio.pe,"Av. Javier Prado 772, Chiclayo","Av. Angamos 748, Chiclayo",977800699,Marketplace,Miguel Flores,VEN2480
+AFF00030,Soluciones Rojas,15977112030,RUC15,Soluciones Rojas S.A.C.,camila.flores@negocio.pe,"Av. La Marina 448, Arequipa","Av. Javier Prado 883, Piura",964526468,Call Center,Daniela Rodriguez,VEN5712
+AFF00031,Soluciones Castro,20509929643,RUC20,Soluciones Castro S.A.C.,jorge.silva@corp.com,"Av. Colonial 705, Chiclayo","Av. Universitaria 144, Chiclayo",930879978,Referido,Paula Gomez,VEN4770
+AFF00032,Digital Flores,20821277610,RUC20,Digital Flores S.A.C.,ana.ramirez@hotmail.com,"Av. Javier Prado 704, Trujillo","Av. Angamos 459, Arequipa",915959828,Call Center,Fernando Perez,VEN5835
+AFF00033,Tecnologia Rojas,20884072663,RUC20,Tecnologia Rojas S.A.C.,camila.gomez@gmail.com,"Av. Benavides 854, Chiclayo","Av. Universitaria 880, Chiclayo",991208592,Fuerza de ventas,Jorge Perez,VEN8606
+AFF00034,Importaciones Mendoza,20341934081,RUC20,Importaciones Mendoza S.A.C.,fernando.flores@negocio.pe,"Av. Javier Prado 1102, Piura","Av. Angamos 672, Lima",962423939,Marketplace,Daniela Diaz,VEN6876
+AFF00035,Digital Torres,10311846650,RUC10,Digital Torres S.A.C.,diego.torres@gmail.com,"Av. Brasil 542, Arequipa","Av. Colonial 402, Piura",908112160,Fuerza de ventas,Jose Gutierrez,VEN6869
+AFF00036,Comercial Morales,10502141043,RUC10,Comercial Morales S.A.C.,maria.vargas@corp.com,"Av. Universitaria 1038, Chiclayo","Av. Arequipa 224, Cusco",984174831,Web,Sofia Diaz,VEN5505
+AFF00037,Soluciones Castro,20653954607,RUC20,Soluciones Castro S.A.C.,pedro.castro@empresa.pe,"Av. Benavides 916, Cusco","Av. Javier Prado 740, Cusco",932964004,Marketplace,Fernando Mendoza,VEN7105
+AFF00038,Servicios Diaz,10555313678,RUC10,Servicios Diaz S.A.C.,ana.ramirez@corp.com,"Av. Brasil 416, Chiclayo","Av. Benavides 559, Lima",935122457,Alianza Bancaria,Valeria Flores,VEN1430
+AFF00039,Comercial Gomez,20982173308,RUC20,Comercial Gomez S.A.C.,jorge.gomez@corp.com,"Av. Brasil 870, Cusco","Av. Benavides 798, Arequipa",937750016,Marketplace,Jose Morales,VEN2336
+AFF00040,Soluciones Castro,15446425316,RUC15,Soluciones Castro S.A.C.,paula.rojas@corp.com,"Av. Arequipa 115, Arequipa","Av. Universitaria 532, Arequipa",972144152,Alianza Bancaria,Valeria Perez,VEN6802
+AFF00041,Distribuidora Rodriguez,10374403446,RUC10,Distribuidora Rodriguez S.A.C.,valeria.gomez@corp.com,"Av. Benavides 841, Lima","Av. Angamos 316, Arequipa",944087270,Marketplace,Jorge Perez,VEN2868
+AFF00042,Logistica Vargas,20593788211,RUC20,Logistica Vargas S.A.C.,jose.gutierrez@corp.com,"Av. Benavides 761, Chiclayo","Av. Colonial 409, Cusco",904320534,Fuerza de ventas,Luis Rodriguez,VEN7041
+AFF00043,Digital Vargas,15088654578,RUC15,Digital Vargas S.A.C.,fernando.mendoza@corp.com,"Av. La Marina 226, Cusco","Av. Javier Prado 803, Chiclayo",906079563,Referido,Pedro Flores,VEN7347
+AFF00044,Importaciones Mendoza,15760633532,RUC15,Importaciones Mendoza S.A.C.,jose.flores@empresa.pe,"Av. Universitaria 902, Arequipa","Av. Javier Prado 734, Piura",937868765,Marketplace,Luis Diaz,VEN7937
+AFF00045,Distribuidora Mendoza,20331294210,RUC20,Distribuidora Mendoza S.A.C.,maria.rojas@corp.com,"Av. La Marina 871, Arequipa","Av. La Marina 470, Chiclayo",978144624,Referido,Ana Sanchez,VEN8355
+AFF00046,Retail Castro,10538483994,RUC10,Retail Castro S.A.C.,valeria.gutierrez@hotmail.com,"Av. Brasil 383, Trujillo","Av. Arequipa 1084, Trujillo",951882729,Web,Jorge Rojas,VEN8167
+AFF00047,Servicios Silva,10924300529,RUC10,Servicios Silva S.A.C.,camila.torres@empresa.pe,"Av. La Marina 381, Lima","Av. Universitaria 1067, Chiclayo",987469021,Marketplace,Carlos Flores,VEN9647
+AFF00048,Importaciones Ramirez,15123047419,RUC15,Importaciones Ramirez S.A.C.,carlos.sanchez@negocio.pe,"Av. Arequipa 822, Arequipa","Av. Angamos 483, Chiclayo",965395750,Evento Comercial,Sofia Morales,VEN8702
+AFF00049,Retail Flores,10692073767,RUC10,Retail Flores S.A.C.,diego.rodriguez@hotmail.com,"Av. Benavides 1080, Chiclayo","Av. La Marina 376, Lima",979027833,Call Center,Ana Flores,VEN9897
+AFF00050,Inversiones Flores,15271378313,RUC15,Inversiones Flores S.A.C.,jorge.morales@hotmail.com,"Av. Benavides 1118, Trujillo","Av. Universitaria 269, Chiclayo",944912132,Call Center,Fernando Mendoza,VEN7981
+AFF00051,Retail Gutierrez,10630839299,RUC10,Retail Gutierrez S.A.C.,luis.sanchez@hotmail.com,"Av. Arequipa 392, Piura","Av. Benavides 171, Arequipa",907335669,Referido,Jorge Flores,VEN8273
+AFF00052,Logistica Torres,10553621743,RUC10,Logistica Torres S.A.C.,maria.ramirez@corp.com,"Av. Universitaria 1105, Arequipa","Av. Javier Prado 377, Lima",948406833,Fuerza de ventas,Miguel Morales,VEN9882
+AFF00053,Distribuidora Rojas,15887967512,RUC15,Distribuidora Rojas S.A.C.,jose.torres@corp.com,"Av. Colonial 1057, Piura","Av. La Marina 276, Lima",939757809,Marketplace,Paula Perez,VEN2215
+AFF00054,Importaciones Ramirez,15451855715,RUC15,Importaciones Ramirez S.A.C.,ana.silva@hotmail.com,"Av. La Marina 760, Chiclayo","Av. Brasil 808, Piura",988265135,Alianza Bancaria,Maria Rojas,VEN3762
+AFF00055,Soluciones Gutierrez,20916768580,RUC20,Soluciones Gutierrez S.A.C.,ana.sanchez@corp.com,"Av. Angamos 162, Cusco","Av. Universitaria 718, Cusco",928446144,Referido,Miguel Sanchez,VEN3353
+AFF00056,Importaciones Gomez,15839337512,RUC15,Importaciones Gomez S.A.C.,maria.ramirez@gmail.com,"Av. Universitaria 886, Piura","Av. Angamos 608, Arequipa",989711948,Call Center,Fernando Torres,VEN1379
+AFF00057,Servicios Castro,10959230486,RUC10,Servicios Castro S.A.C.,paula.ramirez@hotmail.com,"Av. Universitaria 849, Cusco","Av. Colonial 192, Cusco",905323458,Alianza Bancaria,Carlos Silva,VEN2946
+AFF00058,Distribuidora Gutierrez,10937397155,RUC10,Distribuidora Gutierrez S.A.C.,ana.perez@negocio.pe,"Av. Benavides 405, Piura","Av. La Marina 771, Piura",933685554,Alianza Bancaria,Jose Morales,VEN5911
+AFF00059,Comercial Diaz,15836957760,RUC15,Comercial Diaz S.A.C.,paula.ramirez@negocio.pe,"Av. La Marina 1173, Chiclayo","Av. Angamos 402, Chiclayo",925714442,Alianza Bancaria,Sofia Morales,VEN8726
+AFF00060,Tecnologia Diaz,20775594394,RUC20,Tecnologia Diaz S.A.C.,diego.rojas@negocio.pe,"Av. Brasil 604, Trujillo","Av. Universitaria 560, Trujillo",977644597,Referido,Camila Sanchez,VEN2996
+AFF00061,Tecnologia Morales,20639898227,RUC20,Tecnologia Morales S.A.C.,camila.mendoza@negocio.pe,"Av. Brasil 513, Piura","Av. Universitaria 656, Arequipa",917209221,Referido,Fernando Sanchez,VEN8739
+AFF00062,Comercial Mendoza,10619916846,RUC10,Comercial Mendoza S.A.C.,valeria.flores@gmail.com,"Av. Brasil 1195, Chiclayo","Av. Arequipa 458, Cusco",981993499,Referido,Valeria Sanchez,VEN1613
+AFF00063,Servicios Flores,10269346581,RUC10,Servicios Flores S.A.C.,fernando.ramirez@hotmail.com,"Av. Benavides 626, Chiclayo","Av. La Marina 128, Chiclayo",932616644,Referido,Pedro Gutierrez,VEN2421
+AFF00064,Distribuidora Morales,15611322279,RUC15,Distribuidora Morales S.A.C.,valeria.diaz@hotmail.com,"Av. Arequipa 342, Cusco","Av. Universitaria 427, Cusco",969876693,Web,Carlos Ramirez,VEN4590
+AFF00065,Logistica Rojas,10449379788,RUC10,Logistica Rojas S.A.C.,sofia.sanchez@empresa.pe,"Av. Javier Prado 329, Lima","Av. Brasil 1199, Arequipa",918467484,Fuerza de ventas,Luis Rojas,VEN8429
+AFF00066,Servicios Rojas,10540487387,RUC10,Servicios Rojas S.A.C.,luis.perez@gmail.com,"Av. Javier Prado 1066, Lima","Av. Universitaria 937, Arequipa",977964938,Call Center,Daniela Flores,VEN7154
+AFF00067,Comercial Ramirez,10665631557,RUC10,Comercial Ramirez S.A.C.,sofia.silva@negocio.pe,"Av. Angamos 1189, Cusco","Av. Brasil 606, Cusco",932971847,Fuerza de ventas,Carlos Gutierrez,VEN4943
+AFF00068,Digital Flores,10054682045,RUC10,Digital Flores S.A.C.,ana.rodriguez@corp.com,"Av. Colonial 585, Trujillo","Av. La Marina 1167, Arequipa",942557165,Fuerza de ventas,Valeria Torres,VEN6642
+AFF00069,Logistica Mendoza,20673413748,RUC20,Logistica Mendoza S.A.C.,valeria.silva@gmail.com,"Av. Angamos 953, Piura","Av. La Marina 895, Arequipa",923043580,Call Center,Jose Gutierrez,VEN1647
+AFF00070,Logistica Mendoza,10177548390,RUC10,Logistica Mendoza S.A.C.,pedro.morales@hotmail.com,"Av. Brasil 912, Arequipa","Av. Colonial 679, Cusco",946338487,Evento Comercial,Maria Morales,VEN6246
+AFF00071,Inversiones Diaz,10345212954,RUC10,Inversiones Diaz S.A.C.,jose.torres@hotmail.com,"Av. Benavides 791, Trujillo","Av. Benavides 1104, Cusco",917174956,Fuerza de ventas,Diego Torres,VEN9584
+AFF00072,Comercial Diaz,10808001601,RUC10,Comercial Diaz S.A.C.,pedro.rojas@corp.com,"Av. Benavides 1099, Lima","Av. Arequipa 1189, Piura",940752564,Web,Fernando Flores,VEN2753
+AFF00073,Servicios Sanchez,10526237094,RUC10,Servicios Sanchez S.A.C.,sofia.morales@gmail.com,"Av. Javier Prado 930, Cusco","Av. Angamos 1074, Lima",967086399,Alianza Bancaria,Sofia Ramirez,VEN1697
+AFF00074,Soluciones Diaz,10288400985,RUC10,Soluciones Diaz S.A.C.,ana.rodriguez@hotmail.com,"Av. Angamos 257, Trujillo","Av. La Marina 592, Piura",983837197,Alianza Bancaria,Diego Perez,VEN6666
+AFF00075,Retail Castro,10020665936,RUC10,Retail Castro S.A.C.,fernando.vargas@negocio.pe,"Av. La Marina 878, Lima","Av. Universitaria 604, Chiclayo",902371330,Referido,Sofia Flores,VEN8286
+AFF00076,Tecnologia Castro,15710455105,RUC15,Tecnologia Castro S.A.C.,diego.silva@negocio.pe,"Av. Javier Prado 597, Piura","Av. La Marina 879, Arequipa",913404440,Referido,Jorge Perez,VEN5040
+AFF00077,Digital Rodriguez,20651139368,RUC20,Digital Rodriguez S.A.C.,diego.vargas@empresa.pe,"Av. Colonial 511, Cusco","Av. Colonial 463, Cusco",992645238,Call Center,Diego Castro,VEN6980
+AFF00078,Inversiones Sanchez,10919170792,RUC10,Inversiones Sanchez S.A.C.,valeria.silva@negocio.pe,"Av. La Marina 720, Arequipa","Av. Universitaria 415, Chiclayo",943455598,Call Center,Luis Silva,VEN9907
+AFF00079,Distribuidora Gutierrez,10738560763,RUC10,Distribuidora Gutierrez S.A.C.,ana.diaz@negocio.pe,"Av. Javier Prado 121, Lima","Av. Universitaria 554, Piura",975623466,Web,Jorge Gutierrez,VEN6651
+AFF00080,Logistica Morales,10429087337,RUC10,Logistica Morales S.A.C.,paula.flores@negocio.pe,"Av. Colonial 237, Trujillo","Av. Arequipa 335, Lima",986619211,Alianza Bancaria,Paula Gomez,VEN7985
+AFF00081,Tecnologia Gutierrez,15241640615,RUC15,Tecnologia Gutierrez S.A.C.,jorge.perez@gmail.com,"Av. Javier Prado 1199, Arequipa","Av. Colonial 767, Arequipa",942856565,Referido,Pedro Torres,VEN6766
+AFF00082,Inversiones Castro,15687260113,RUC15,Inversiones Castro S.A.C.,lucia.flores@corp.com,"Av. La Marina 885, Cusco","Av. La Marina 1096, Chiclayo",959911218,Alianza Bancaria,Jose Rojas,VEN1878
+AFF00083,Digital Perez,15941356447,RUC15,Digital Perez S.A.C.,fernando.vargas@hotmail.com,"Av. Universitaria 166, Trujillo","Av. Brasil 691, Arequipa",975745525,Referido,Lucia Gomez,VEN9880
+AFF00084,Servicios Gutierrez,10742476280,RUC10,Servicios Gutierrez S.A.C.,miguel.flores@hotmail.com,"Av. Brasil 818, Chiclayo","Av. Angamos 439, Piura",912203253,Marketplace,Luis Vargas,VEN5794
+AFF00085,Importaciones Torres,15595981740,RUC15,Importaciones Torres S.A.C.,miguel.silva@hotmail.com,"Av. Colonial 606, Chiclayo","Av. Angamos 1102, Arequipa",952446805,Referido,Jose Morales,VEN7046
+AFF00086,Inversiones Silva,15930777463,RUC15,Inversiones Silva S.A.C.,luis.gutierrez@hotmail.com,"Av. Benavides 649, Trujillo","Av. Universitaria 791, Piura",955436007,Call Center,Jorge Torres,VEN1266
+AFF00087,Servicios Flores,10914949983,RUC10,Servicios Flores S.A.C.,miguel.gomez@hotmail.com,"Av. Arequipa 911, Chiclayo","Av. Universitaria 579, Cusco",967041260,Marketplace,Camila Ramirez,VEN6629
+AFF00088,Importaciones Gomez,10941037138,RUC10,Importaciones Gomez S.A.C.,jose.castro@corp.com,"Av. Arequipa 436, Cusco","Av. Colonial 536, Chiclayo",979642811,Marketplace,Jose Sanchez,VEN7291
+AFF00089,Retail Diaz,15931205667,RUC15,Retail Diaz S.A.C.,carlos.silva@corp.com,"Av. Brasil 902, Trujillo","Av. Arequipa 590, Cusco",932608033,Call Center,Valeria Torres,VEN7895
+AFF00090,Retail Gutierrez,15514905029,RUC15,Retail Gutierrez S.A.C.,jorge.rojas@negocio.pe,"Av. Angamos 923, Lima","Av. La Marina 668, Lima",935285368,Marketplace,Valeria Sanchez,VEN2083
+AFF00091,Importaciones Morales,15678004463,RUC15,Importaciones Morales S.A.C.,lucia.gomez@gmail.com,"Av. La Marina 1116, Trujillo","Av. Universitaria 441, Trujillo",917287082,Fuerza de ventas,Carlos Morales,VEN5308
+AFF00092,Comercial Torres,20964508117,RUC20,Comercial Torres S.A.C.,maria.torres@gmail.com,"Av. Benavides 845, Cusco","Av. La Marina 466, Lima",959743472,Fuerza de ventas,Carlos Perez,VEN7108
+AFF00093,Logistica Perez,10591899042,RUC10,Logistica Perez S.A.C.,valeria.flores@empresa.pe,"Av. Brasil 697, Piura","Av. Universitaria 596, Cusco",939977571,Call Center,Luis Rojas,VEN1391
+AFF00094,Logistica Perez,10566037373,RUC10,Logistica Perez S.A.C.,pedro.rojas@hotmail.com,"Av. Universitaria 290, Lima","Av. Brasil 1164, Cusco",973900180,Alianza Bancaria,Sofia Castro,VEN2020
+AFF00095,Digital Gomez,15612893834,RUC15,Digital Gomez S.A.C.,sofia.gomez@hotmail.com,"Av. Javier Prado 436, Cusco","Av. Benavides 743, Cusco",913744808,Referido,Pedro Rodriguez,VEN1660
+AFF00096,Retail Torres,10830235629,RUC10,Retail Torres S.A.C.,carlos.castro@gmail.com,"Av. Benavides 308, Arequipa","Av. Javier Prado 124, Lima",989183665,Referido,Fernando Rojas,VEN2228
+AFF00097,Inversiones Vargas,10916808819,RUC10,Inversiones Vargas S.A.C.,ana.rodriguez@gmail.com,"Av. Angamos 973, Arequipa","Av. Colonial 539, Arequipa",924166648,Call Center,Daniela Silva,VEN1999
+AFF00098,Digital Rojas,10211856879,RUC10,Digital Rojas S.A.C.,camila.vargas@empresa.pe,"Av. Angamos 653, Arequipa","Av. Arequipa 753, Piura",928709579,Web,Paula Flores,VEN2640
+AFF00099,Soluciones Diaz,10628909287,RUC10,Soluciones Diaz S.A.C.,camila.mendoza@empresa.pe,"Av. Colonial 157, Chiclayo","Av. Colonial 391, Piura",998895100,Alianza Bancaria,Lucia Rodriguez,VEN4584
+AFF00100,Servicios Silva,10509217983,RUC10,Servicios Silva S.A.C.,carlos.rodriguez@corp.com,"Av. Colonial 248, Trujillo","Av. Angamos 306, Trujillo",931197961,Alianza Bancaria,Jose Gutierrez,VEN6846
+AFF00101,Digital Torres,10683721075,RUC10,Digital Torres S.A.C.,ana.rodriguez@corp.com,"Av. Javier Prado 1116, Arequipa","Av. Colonial 259, Arequipa",933698673,Fuerza de ventas,Diego Mendoza,VEN5345
+AFF00102,Retail Castro,10202103798,RUC10,Retail Castro S.A.C.,paula.mendoza@gmail.com,"Av. Benavides 561, Arequipa","Av. Benavides 250, Lima",923901375,Fuerza de ventas,Jorge Flores,VEN6536
+AFF00103,Tecnologia Ramirez,20987466403,RUC20,Tecnologia Ramirez S.A.C.,pedro.castro@hotmail.com,"Av. Javier Prado 201, Cusco","Av. Benavides 414, Lima",934266101,Referido,Miguel Sanchez,VEN2342
+AFF00104,Tecnologia Vargas,15833460518,RUC15,Tecnologia Vargas S.A.C.,camila.rodriguez@negocio.pe,"Av. Universitaria 563, Trujillo","Av. Arequipa 409, Chiclayo",960359558,Evento Comercial,Fernando Perez,VEN9561
+AFF00105,Importaciones Torres,15969522380,RUC15,Importaciones Torres S.A.C.,jose.gomez@hotmail.com,"Av. La Marina 187, Cusco","Av. Javier Prado 991, Arequipa",996829903,Call Center,Fernando Rodriguez,VEN6343
+AFF00106,Servicios Gutierrez,15590757115,RUC15,Servicios Gutierrez S.A.C.,maria.mendoza@empresa.pe,"Av. Colonial 941, Trujillo","Av. Angamos 1094, Piura",960216608,Referido,Maria Diaz,VEN4892
+AFF00107,Tecnologia Morales,10798083246,RUC10,Tecnologia Morales S.A.C.,maria.silva@negocio.pe,"Av. Colonial 651, Chiclayo","Av. Angamos 282, Arequipa",949445307,Fuerza de ventas,Sofia Rodriguez,VEN6097
+AFF00108,Soluciones Ramirez,20518801882,RUC20,Soluciones Ramirez S.A.C.,fernando.perez@empresa.pe,"Av. Benavides 1134, Cusco","Av. Javier Prado 162, Arequipa",935185318,Marketplace,Camila Morales,VEN2480
+AFF00109,Importaciones Sanchez,15008722226,RUC15,Importaciones Sanchez S.A.C.,carlos.silva@hotmail.com,"Av. Arequipa 558, Trujillo","Av. Universitaria 663, Cusco",988423565,Fuerza de ventas,Carlos Vargas,VEN9380
+AFF00110,Tecnologia Torres,20985526432,RUC20,Tecnologia Torres S.A.C.,diego.silva@hotmail.com,"Av. Brasil 216, Piura","Av. Angamos 754, Chiclayo",910429475,Alianza Bancaria,Miguel Ramirez,VEN4111
+AFF00111,Importaciones Morales,15725796588,RUC15,Importaciones Morales S.A.C.,lucia.ramirez@empresa.pe,"Av. La Marina 787, Chiclayo","Av. Javier Prado 555, Trujillo",928483541,Fuerza de ventas,Maria Vargas,VEN2166
+AFF00112,Distribuidora Silva,15858320812,RUC15,Distribuidora Silva S.A.C.,daniela.diaz@hotmail.com,"Av. Javier Prado 1098, Trujillo","Av. La Marina 741, Chiclayo",904275177,Web,Fernando Rodriguez,VEN8105
+AFF00113,Soluciones Torres,20444057987,RUC20,Soluciones Torres S.A.C.,pedro.perez@empresa.pe,"Av. Universitaria 364, Lima","Av. Angamos 1130, Piura",930094554,Marketplace,Carlos Sanchez,VEN3192
+AFF00114,Retail Rodriguez,15947198029,RUC15,Retail Rodriguez S.A.C.,pedro.morales@gmail.com,"Av. Colonial 176, Cusco","Av. Universitaria 1195, Piura",909660643,Alianza Bancaria,Carlos Diaz,VEN5140
+AFF00115,Digital Gomez,15726041567,RUC15,Digital Gomez S.A.C.,daniela.silva@empresa.pe,"Av. Javier Prado 317, Cusco","Av. Brasil 509, Trujillo",989341596,Call Center,Maria Rojas,VEN6416
+AFF00116,Soluciones Vargas,10069861057,RUC10,Soluciones Vargas S.A.C.,maria.mendoza@empresa.pe,"Av. Universitaria 1050, Lima","Av. Javier Prado 457, Lima",983641880,Web,Miguel Sanchez,VEN3793
+AFF00117,Logistica Gutierrez,15346808149,RUC15,Logistica Gutierrez S.A.C.,miguel.silva@negocio.pe,"Av. La Marina 331, Arequipa","Av. Arequipa 426, Lima",945861330,Marketplace,Jorge Morales,VEN3140
+AFF00118,Retail Morales,15914023767,RUC15,Retail Morales S.A.C.,sofia.sanchez@corp.com,"Av. Javier Prado 986, Chiclayo","Av. Brasil 1086, Trujillo",966188609,Alianza Bancaria,Diego Rojas,VEN8688
+AFF00119,Digital Vargas,15804290264,RUC15,Digital Vargas S.A.C.,sofia.gomez@gmail.com,"Av. Benavides 1015, Trujillo","Av. Javier Prado 1118, Chiclayo",961450066,Referido,Fernando Vargas,VEN9328
+AFF00120,Logistica Gomez,20269302456,RUC20,Logistica Gomez S.A.C.,paula.morales@gmail.com,"Av. Brasil 104, Trujillo","Av. Colonial 697, Piura",957011771,Alianza Bancaria,Camila Morales,VEN4209
+AFF00121,Digital Rojas,10182813706,RUC10,Digital Rojas S.A.C.,maria.gutierrez@hotmail.com,"Av. Benavides 108, Piura","Av. Arequipa 986, Piura",945915713,Alianza Bancaria,Fernando Vargas,VEN6273
+AFF00122,Retail Silva,20846623328,RUC20,Retail Silva S.A.C.,jose.castro@empresa.pe,"Av. Brasil 511, Arequipa","Av. Universitaria 807, Chiclayo",917915677,Alianza Bancaria,Valeria Silva,VEN8870
+AFF00123,Comercial Torres,20564782885,RUC20,Comercial Torres S.A.C.,carlos.castro@empresa.pe,"Av. La Marina 686, Chiclayo","Av. Universitaria 399, Lima",962708187,Evento Comercial,Jose Perez,VEN4675
+AFF00124,Tecnologia Torres,20635766034,RUC20,Tecnologia Torres S.A.C.,diego.rojas@corp.com,"Av. Benavides 561, Chiclayo","Av. Colonial 502, Chiclayo",992161153,Call Center,Ana Perez,VEN5572
+AFF00125,Distribuidora Rojas,20218049095,RUC20,Distribuidora Rojas S.A.C.,valeria.vargas@hotmail.com,"Av. La Marina 1166, Lima","Av. La Marina 951, Piura",950223327,Alianza Bancaria,Camila Gomez,VEN8780
+AFF00126,Tecnologia Rojas,20890649669,RUC20,Tecnologia Rojas S.A.C.,diego.castro@empresa.pe,"Av. Arequipa 1158, Trujillo","Av. Benavides 1096, Lima",926300975,Marketplace,Maria Castro,VEN2072
+AFF00127,Logistica Morales,10678415797,RUC10,Logistica Morales S.A.C.,luis.morales@empresa.pe,"Av. Arequipa 279, Lima","Av. Arequipa 464, Trujillo",955223640,Marketplace,Jose Perez,VEN2938
+AFF00128,Logistica Castro,20070708352,RUC20,Logistica Castro S.A.C.,valeria.diaz@negocio.pe,"Av. Arequipa 1070, Arequipa","Av. Brasil 379, Chiclayo",937591697,Marketplace,Luis Ramirez,VEN7113
+AFF00129,Retail Rodriguez,10551055937,RUC10,Retail Rodriguez S.A.C.,camila.torres@hotmail.com,"Av. La Marina 552, Piura","Av. Universitaria 497, Lima",917889945,Referido,Daniela Mendoza,VEN2103
+AFF00130,Digital Sanchez,15074316169,RUC15,Digital Sanchez S.A.C.,diego.vargas@empresa.pe,"Av. La Marina 846, Trujillo","Av. Angamos 445, Lima",937762363,Call Center,Fernando Flores,VEN8583
+AFF00131,Servicios Mendoza,15335168815,RUC15,Servicios Mendoza S.A.C.,miguel.morales@gmail.com,"Av. Arequipa 929, Piura","Av. Brasil 175, Piura",928561385,Evento Comercial,Luis Morales,VEN5767
+AFF00132,Digital Diaz,10453568861,RUC10,Digital Diaz S.A.C.,jose.vargas@hotmail.com,"Av. Benavides 834, Lima","Av. Brasil 1098, Arequipa",903029344,Fuerza de ventas,Lucia Rodriguez,VEN1653
+AFF00133,Tecnologia Castro,20375882516,RUC20,Tecnologia Castro S.A.C.,camila.diaz@hotmail.com,"Av. Angamos 822, Trujillo","Av. Benavides 1087, Piura",908425211,Alianza Bancaria,Luis Rojas,VEN2938
+AFF00134,Retail Perez,20287442180,RUC20,Retail Perez S.A.C.,ana.rodriguez@corp.com,"Av. La Marina 214, Arequipa","Av. Universitaria 468, Piura",995507620,Call Center,Lucia Rodriguez,VEN8723
+AFF00135,Digital Gomez,15186781627,RUC15,Digital Gomez S.A.C.,diego.mendoza@hotmail.com,"Av. Angamos 889, Arequipa","Av. Javier Prado 133, Arequipa",959686195,Evento Comercial,Fernando Diaz,VEN9706
+AFF00136,Retail Castro,20706950964,RUC20,Retail Castro S.A.C.,daniela.flores@hotmail.com,"Av. Benavides 880, Trujillo","Av. Javier Prado 971, Arequipa",927905520,Marketplace,Ana Morales,VEN1116
+AFF00137,Distribuidora Diaz,20553284145,RUC20,Distribuidora Diaz S.A.C.,miguel.silva@empresa.pe,"Av. Angamos 517, Cusco","Av. Benavides 466, Trujillo",954957318,Fuerza de ventas,Daniela Diaz,VEN4764
+AFF00138,Servicios Silva,15791578660,RUC15,Servicios Silva S.A.C.,jorge.sanchez@hotmail.com,"Av. Benavides 991, Lima","Av. Javier Prado 638, Arequipa",936794629,Fuerza de ventas,Carlos Gutierrez,VEN3871
+AFF00139,Soluciones Sanchez,20408951756,RUC20,Soluciones Sanchez S.A.C.,lucia.sanchez@gmail.com,"Av. La Marina 277, Trujillo","Av. Angamos 823, Chiclayo",935570028,Alianza Bancaria,Ana Flores,VEN6703
+AFF00140,Servicios Gutierrez,15926195241,RUC15,Servicios Gutierrez S.A.C.,luis.rojas@corp.com,"Av. Universitaria 612, Chiclayo","Av. Benavides 872, Piura",942376884,Referido,Valeria Flores,VEN2106
+AFF00141,Distribuidora Gomez,15696239508,RUC15,Distribuidora Gomez S.A.C.,sofia.ramirez@corp.com,"Av. La Marina 1075, Trujillo","Av. Colonial 547, Piura",929694178,Web,Luis Castro,VEN4755
+AFF00142,Digital Flores,10883710940,RUC10,Digital Flores S.A.C.,ana.silva@negocio.pe,"Av. Universitaria 1105, Arequipa","Av. Universitaria 914, Arequipa",971549038,Evento Comercial,Paula Flores,VEN3863
+AFF00143,Tecnologia Vargas,15964602536,RUC15,Tecnologia Vargas S.A.C.,miguel.rodriguez@corp.com,"Av. Colonial 849, Arequipa","Av. Benavides 968, Arequipa",947344596,Evento Comercial,Miguel Torres,VEN2636
+AFF00144,Logistica Ramirez,20224319181,RUC20,Logistica Ramirez S.A.C.,paula.rodriguez@empresa.pe,"Av. Arequipa 915, Lima","Av. La Marina 222, Arequipa",984643359,Referido,Diego Gutierrez,VEN6638
+AFF00145,Logistica Mendoza,10436656592,RUC10,Logistica Mendoza S.A.C.,diego.sanchez@gmail.com,"Av. Angamos 686, Cusco","Av. La Marina 443, Chiclayo",983658012,Referido,Paula Gutierrez,VEN5773
+AFF00146,Soluciones Sanchez,20262483594,RUC20,Soluciones Sanchez S.A.C.,lucia.silva@empresa.pe,"Av. Javier Prado 531, Arequipa","Av. Angamos 310, Lima",908503702,Web,Carlos Rodriguez,VEN2381
+AFF00147,Logistica Vargas,20932741510,RUC20,Logistica Vargas S.A.C.,camila.silva@corp.com,"Av. Universitaria 1011, Arequipa","Av. La Marina 1035, Chiclayo",978465942,Fuerza de ventas,Diego Silva,VEN8239
+AFF00148,Comercial Gutierrez,15323088340,RUC15,Comercial Gutierrez S.A.C.,paula.gutierrez@negocio.pe,"Av. Universitaria 573, Lima","Av. Colonial 486, Cusco",984276820,Marketplace,Paula Ramirez,VEN4924
+AFF00149,Logistica Diaz,20798627848,RUC20,Logistica Diaz S.A.C.,lucia.rodriguez@negocio.pe,"Av. Universitaria 1107, Arequipa","Av. Colonial 139, Arequipa",905112772,Web,Valeria Gomez,VEN1241
+AFF00150,Inversiones Gomez,15247436007,RUC15,Inversiones Gomez S.A.C.,jose.perez@corp.com,"Av. Benavides 471, Arequipa","Av. Universitaria 881, Lima",917274704,Evento Comercial,Miguel Gutierrez,VEN2539
+AFF00151,Tecnologia Torres,20623991775,RUC20,Tecnologia Torres S.A.C.,maria.ramirez@empresa.pe,"Av. Arequipa 546, Lima","Av. Brasil 989, Trujillo",907532956,Marketplace,Paula Sanchez,VEN3539
+AFF00152,Logistica Torres,15724639703,RUC15,Logistica Torres S.A.C.,jose.morales@empresa.pe,"Av. Colonial 998, Chiclayo","Av. Brasil 143, Chiclayo",937207554,Alianza Bancaria,Maria Rodriguez,VEN4057
+AFF00153,Comercial Gutierrez,20372895012,RUC20,Comercial Gutierrez S.A.C.,miguel.rojas@corp.com,"Av. Angamos 479, Lima","Av. Colonial 589, Trujillo",976535456,Referido,Camila Vargas,VEN7714
+AFF00154,Logistica Rojas,20306091011,RUC20,Logistica Rojas S.A.C.,ana.diaz@corp.com,"Av. Universitaria 200, Trujillo","Av. Brasil 245, Lima",992480805,Call Center,Jorge Sanchez,VEN7046
+AFF00155,Soluciones Rojas,20065780251,RUC20,Soluciones Rojas S.A.C.,sofia.rojas@hotmail.com,"Av. La Marina 950, Chiclayo","Av. Javier Prado 833, Chiclayo",946811431,Alianza Bancaria,Jorge Torres,VEN8258
+AFF00156,Logistica Vargas,15959846832,RUC15,Logistica Vargas S.A.C.,pedro.castro@negocio.pe,"Av. Arequipa 170, Trujillo","Av. Arequipa 1160, Arequipa",993328086,Referido,Miguel Flores,VEN9376
+AFF00157,Soluciones Morales,20550412822,RUC20,Soluciones Morales S.A.C.,valeria.gomez@gmail.com,"Av. Colonial 1088, Arequipa","Av. Benavides 295, Piura",960837938,Call Center,Jorge Diaz,VEN7824
+AFF00158,Comercial Sanchez,10826607330,RUC10,Comercial Sanchez S.A.C.,jose.flores@negocio.pe,"Av. Benavides 1133, Lima","Av. Brasil 984, Trujillo",971347523,Call Center,Sofia Rodriguez,VEN3136
+AFF00159,Inversiones Castro,10413559522,RUC10,Inversiones Castro S.A.C.,daniela.flores@empresa.pe,"Av. Colonial 490, Trujillo","Av. Colonial 149, Trujillo",913886492,Marketplace,Luis Gomez,VEN7124
+AFF00160,Comercial Flores,10781099880,RUC10,Comercial Flores S.A.C.,maria.ramirez@hotmail.com,"Av. Brasil 517, Piura","Av. Universitaria 1089, Piura",971605601,Referido,Fernando Vargas,VEN4288
+AFF00161,Inversiones Rojas,20606032868,RUC20,Inversiones Rojas S.A.C.,carlos.ramirez@gmail.com,"Av. Colonial 1092, Piura","Av. Javier Prado 481, Arequipa",954902533,Web,Jorge Torres,VEN1301
+AFF00162,Importaciones Flores,15633992023,RUC15,Importaciones Flores S.A.C.,carlos.rojas@negocio.pe,"Av. La Marina 279, Chiclayo","Av. Angamos 1166, Chiclayo",966221993,Alianza Bancaria,Miguel Torres,VEN3158
+AFF00163,Servicios Rojas,10656216894,RUC10,Servicios Rojas S.A.C.,jose.sanchez@corp.com,"Av. Javier Prado 477, Trujillo","Av. La Marina 160, Trujillo",984449892,Evento Comercial,Lucia Flores,VEN4079
+AFF00164,Retail Silva,10109666520,RUC10,Retail Silva S.A.C.,luis.morales@corp.com,"Av. Benavides 865, Arequipa","Av. Angamos 1106, Cusco",911070247,Web,Paula Rodriguez,VEN4351
+AFF00165,Digital Morales,10194668847,RUC10,Digital Morales S.A.C.,jorge.morales@corp.com,"Av. Arequipa 1166, Lima","Av. Benavides 1035, Lima",982590379,Web,Diego Castro,VEN5770
+AFF00166,Digital Mendoza,15338446051,RUC15,Digital Mendoza S.A.C.,fernando.gomez@corp.com,"Av. La Marina 905, Cusco","Av. Colonial 1023, Lima",915724269,Evento Comercial,Maria Rodriguez,VEN3686
+AFF00167,Importaciones Mendoza,20707607796,RUC20,Importaciones Mendoza S.A.C.,lucia.castro@empresa.pe,"Av. La Marina 432, Arequipa","Av. La Marina 205, Cusco",937921890,Evento Comercial,Jorge Perez,VEN5146
+AFF00168,Retail Ramirez,10485082544,RUC10,Retail Ramirez S.A.C.,luis.diaz@corp.com,"Av. Brasil 200, Arequipa","Av. La Marina 212, Chiclayo",931056301,Web,Carlos Torres,VEN3643
+AFF00169,Inversiones Silva,20266559730,RUC20,Inversiones Silva S.A.C.,valeria.flores@gmail.com,"Av. Angamos 232, Trujillo","Av. Benavides 375, Lima",962556617,Marketplace,Camila Mendoza,VEN9666
+AFF00170,Digital Vargas,10469926359,RUC10,Digital Vargas S.A.C.,camila.mendoza@corp.com,"Av. Benavides 1108, Arequipa","Av. Brasil 694, Arequipa",900618794,Referido,Jose Diaz,VEN6728
+AFF00171,Inversiones Morales,20826620357,RUC20,Inversiones Morales S.A.C.,maria.sanchez@corp.com,"Av. Arequipa 459, Arequipa","Av. Colonial 792, Chiclayo",944011488,Call Center,Diego Flores,VEN7782
+AFF00172,Comercial Flores,20055650539,RUC20,Comercial Flores S.A.C.,camila.gomez@negocio.pe,"Av. La Marina 897, Arequipa","Av. Javier Prado 731, Chiclayo",987208383,Alianza Bancaria,Jose Ramirez,VEN5953
+AFF00173,Distribuidora Rodriguez,10177940451,RUC10,Distribuidora Rodriguez S.A.C.,paula.morales@gmail.com,"Av. La Marina 520, Chiclayo","Av. Arequipa 1040, Cusco",975096504,Fuerza de ventas,Valeria Gutierrez,VEN2689
+AFF00174,Importaciones Rodriguez,20770762225,RUC20,Importaciones Rodriguez S.A.C.,fernando.sanchez@empresa.pe,"Av. Javier Prado 131, Piura","Av. Javier Prado 523, Piura",933172206,Referido,Maria Ramirez,VEN9856
+AFF00175,Distribuidora Silva,15009030378,RUC15,Distribuidora Silva S.A.C.,fernando.diaz@hotmail.com,"Av. Javier Prado 1053, Piura","Av. La Marina 290, Chiclayo",944674228,Alianza Bancaria,Camila Ramirez,VEN5227
+AFF00176,Distribuidora Diaz,15366784043,RUC15,Distribuidora Diaz S.A.C.,fernando.silva@corp.com,"Av. La Marina 1140, Lima","Av. Angamos 319, Trujillo",950345221,Call Center,Lucia Ramirez,VEN7288
+AFF00177,Digital Diaz,10385747526,RUC10,Digital Diaz S.A.C.,luis.morales@negocio.pe,"Av. Colonial 299, Cusco","Av. La Marina 730, Cusco",901873460,Evento Comercial,Paula Gomez,VEN3276
+AFF00178,Inversiones Morales,20960115351,RUC20,Inversiones Morales S.A.C.,diego.ramirez@empresa.pe,"Av. Javier Prado 116, Piura","Av. Angamos 361, Trujillo",909905912,Fuerza de ventas,Valeria Mendoza,VEN4854
+AFF00179,Inversiones Rodriguez,15733335641,RUC15,Inversiones Rodriguez S.A.C.,jorge.silva@empresa.pe,"Av. La Marina 375, Lima","Av. Javier Prado 132, Arequipa",974490644,Evento Comercial,Camila Silva,VEN7974
+AFF00180,Retail Diaz,20155431658,RUC20,Retail Diaz S.A.C.,sofia.morales@empresa.pe,"Av. Arequipa 177, Piura","Av. Benavides 854, Lima",959075872,Alianza Bancaria,Miguel Castro,VEN2281
+AFF00181,Comercial Vargas,20804790673,RUC20,Comercial Vargas S.A.C.,ana.mendoza@negocio.pe,"Av. Benavides 778, Cusco","Av. Colonial 703, Trujillo",916537265,Alianza Bancaria,Diego Rojas,VEN1845
+AFF00182,Servicios Diaz,20986205821,RUC20,Servicios Diaz S.A.C.,miguel.ramirez@hotmail.com,"Av. La Marina 1014, Trujillo","Av. La Marina 635, Chiclayo",921509958,Evento Comercial,Miguel Perez,VEN9125
+AFF00183,Inversiones Vargas,15724627367,RUC15,Inversiones Vargas S.A.C.,maria.perez@empresa.pe,"Av. Benavides 1190, Arequipa","Av. Angamos 898, Cusco",925427335,Fuerza de ventas,Lucia Vargas,VEN2595
+AFF00184,Digital Gutierrez,20694983206,RUC20,Digital Gutierrez S.A.C.,jorge.vargas@hotmail.com,"Av. Colonial 468, Trujillo","Av. Arequipa 117, Lima",900142210,Fuerza de ventas,Sofia Morales,VEN1931
+AFF00185,Importaciones Ramirez,20689671816,RUC20,Importaciones Ramirez S.A.C.,lucia.mendoza@empresa.pe,"Av. Benavides 255, Chiclayo","Av. Benavides 666, Cusco",966727203,Fuerza de ventas,Maria Morales,VEN5230
+AFF00186,Tecnologia Gomez,15109236154,RUC15,Tecnologia Gomez S.A.C.,maria.mendoza@gmail.com,"Av. Javier Prado 244, Piura","Av. Universitaria 1013, Lima",981696279,Alianza Bancaria,Fernando Morales,VEN1060
+AFF00187,Tecnologia Castro,20774478023,RUC20,Tecnologia Castro S.A.C.,paula.gomez@gmail.com,"Av. Javier Prado 848, Piura","Av. Colonial 264, Cusco",972259623,Fuerza de ventas,Camila Flores,VEN6886
+AFF00188,Comercial Flores,15067117540,RUC15,Comercial Flores S.A.C.,valeria.vargas@gmail.com,"Av. Colonial 187, Cusco","Av. Javier Prado 533, Chiclayo",964681590,Web,Fernando Perez,VEN9010
+AFF00189,Digital Gomez,20096260698,RUC20,Digital Gomez S.A.C.,maria.vargas@gmail.com,"Av. Javier Prado 1118, Piura","Av. Brasil 229, Arequipa",948963951,Evento Comercial,Lucia Silva,VEN4493
+AFF00190,Digital Castro,10531146549,RUC10,Digital Castro S.A.C.,ana.rodriguez@hotmail.com,"Av. Arequipa 1097, Lima","Av. Arequipa 114, Arequipa",997526741,Web,Maria Gutierrez,VEN5439
+AFF00191,Retail Torres,20421657608,RUC20,Retail Torres S.A.C.,valeria.flores@hotmail.com,"Av. Javier Prado 1185, Lima","Av. Colonial 1139, Arequipa",946201189,Call Center,Daniela Perez,VEN3888
+AFF00192,Comercial Vargas,10606243870,RUC10,Comercial Vargas S.A.C.,ana.mendoza@corp.com,"Av. Javier Prado 245, Arequipa","Av. Benavides 767, Cusco",916373078,Call Center,Lucia Rodriguez,VEN4615
+AFF00193,Importaciones Perez,10448194317,RUC10,Importaciones Perez S.A.C.,camila.ramirez@corp.com,"Av. Arequipa 674, Arequipa","Av. Javier Prado 1053, Cusco",947221799,Alianza Bancaria,Pedro Flores,VEN4763
+AFF00194,Soluciones Mendoza,10458244048,RUC10,Soluciones Mendoza S.A.C.,sofia.flores@corp.com,"Av. La Marina 110, Cusco","Av. Arequipa 182, Cusco",975438604,Fuerza de ventas,Daniela Diaz,VEN1203
+AFF00195,Importaciones Silva,20791260437,RUC20,Importaciones Silva S.A.C.,carlos.vargas@negocio.pe,"Av. La Marina 858, Chiclayo","Av. Benavides 102, Chiclayo",908304295,Evento Comercial,Fernando Gutierrez,VEN4393
+AFF00196,Retail Morales,20087096813,RUC20,Retail Morales S.A.C.,ana.flores@gmail.com,"Av. Brasil 383, Trujillo","Av. Brasil 332, Chiclayo",949592723,Referido,Camila Rodriguez,VEN9250
+AFF00197,Servicios Torres,20403458458,RUC20,Servicios Torres S.A.C.,valeria.vargas@negocio.pe,"Av. Javier Prado 264, Cusco","Av. La Marina 690, Lima",912648562,Marketplace,Camila Gutierrez,VEN9870
+AFF00198,Distribuidora Vargas,10447010885,RUC10,Distribuidora Vargas S.A.C.,diego.castro@corp.com,"Av. Benavides 1037, Trujillo","Av. La Marina 727, Arequipa",972328129,Alianza Bancaria,Diego Sanchez,VEN3634
+AFF00199,Importaciones Torres,20511797119,RUC20,Importaciones Torres S.A.C.,jose.vargas@corp.com,"Av. Arequipa 749, Trujillo","Av. La Marina 863, Cusco",951394414,Referido,Miguel Flores,VEN3556
+AFF00200,Servicios Morales,10955628979,RUC10,Servicios Morales S.A.C.,jose.gutierrez@negocio.pe,"Av. Arequipa 385, Chiclayo","Av. Javier Prado 730, Lima",948400652,Evento Comercial,Fernando Flores,VEN5553
+AFF00201,Importaciones Morales,10054605136,RUC10,Importaciones Morales S.A.C.,ana.mendoza@negocio.pe,"Av. Colonial 890, Trujillo","Av. Arequipa 682, Trujillo",939807498,Referido,Camila Castro,VEN3683
+AFF00202,Comercial Castro,20948150248,RUC20,Comercial Castro S.A.C.,diego.gomez@empresa.pe,"Av. Angamos 458, Piura","Av. Benavides 380, Arequipa",913508835,Call Center,Jorge Gomez,VEN4678
+AFF00203,Tecnologia Vargas,10713661621,RUC10,Tecnologia Vargas S.A.C.,sofia.perez@gmail.com,"Av. Colonial 1084, Piura","Av. Angamos 628, Chiclayo",969837025,Web,Maria Gutierrez,VEN6237
+AFF00204,Importaciones Gutierrez,15811249325,RUC15,Importaciones Gutierrez S.A.C.,luis.rojas@gmail.com,"Av. La Marina 760, Trujillo","Av. Universitaria 655, Chiclayo",963531127,Call Center,Pedro Gutierrez,VEN6575
+AFF00205,Servicios Gomez,10112186855,RUC10,Servicios Gomez S.A.C.,maria.castro@hotmail.com,"Av. Arequipa 1082, Trujillo","Av. Universitaria 842, Arequipa",988573708,Web,Fernando Mendoza,VEN3108
+AFF00206,Comercial Gutierrez,20121106707,RUC20,Comercial Gutierrez S.A.C.,daniela.perez@corp.com,"Av. Arequipa 1060, Lima","Av. Universitaria 188, Lima",930016526,Fuerza de ventas,Pedro Gomez,VEN2487
+AFF00207,Soluciones Morales,10899315725,RUC10,Soluciones Morales S.A.C.,maria.silva@hotmail.com,"Av. Universitaria 451, Piura","Av. Arequipa 302, Arequipa",998461618,Call Center,Carlos Rojas,VEN7948
+AFF00208,Servicios Castro,10547345432,RUC10,Servicios Castro S.A.C.,ana.gomez@empresa.pe,"Av. Benavides 738, Chiclayo","Av. Benavides 562, Piura",949488893,Fuerza de ventas,Diego Vargas,VEN9055
+AFF00209,Distribuidora Torres,20146014519,RUC20,Distribuidora Torres S.A.C.,lucia.gomez@corp.com,"Av. Angamos 351, Arequipa","Av. Angamos 1122, Trujillo",977578936,Call Center,Camila Torres,VEN8938
+AFF00210,Inversiones Diaz,20271246100,RUC20,Inversiones Diaz S.A.C.,luis.vargas@empresa.pe,"Av. La Marina 720, Piura","Av. Javier Prado 256, Chiclayo",977726423,Evento Comercial,Carlos Rodriguez,VEN9856
+AFF00211,Importaciones Vargas,20079814840,RUC20,Importaciones Vargas S.A.C.,lucia.rojas@negocio.pe,"Av. La Marina 739, Chiclayo","Av. Angamos 1098, Lima",954554510,Referido,Valeria Mendoza,VEN9105
+AFF00212,Servicios Castro,20963930083,RUC20,Servicios Castro S.A.C.,carlos.gutierrez@empresa.pe,"Av. Colonial 943, Trujillo","Av. Arequipa 600, Arequipa",923068115,Fuerza de ventas,Diego Castro,VEN8551
+AFF00213,Soluciones Flores,20859265933,RUC20,Soluciones Flores S.A.C.,maria.gutierrez@negocio.pe,"Av. Colonial 441, Piura","Av. Universitaria 844, Cusco",926908222,Alianza Bancaria,Paula Gomez,VEN7586
+AFF00214,Tecnologia Rojas,10697552554,RUC10,Tecnologia Rojas S.A.C.,camila.gutierrez@empresa.pe,"Av. Angamos 741, Arequipa","Av. Angamos 923, Trujillo",964710785,Web,Luis Sanchez,VEN8656
+AFF00215,Tecnologia Silva,15956745653,RUC15,Tecnologia Silva S.A.C.,jose.torres@negocio.pe,"Av. Angamos 752, Lima","Av. Brasil 944, Trujillo",986264112,Evento Comercial,Jose Morales,VEN6087
+AFF00216,Logistica Gutierrez,15494922072,RUC15,Logistica Gutierrez S.A.C.,lucia.sanchez@gmail.com,"Av. Arequipa 271, Trujillo","Av. Universitaria 230, Cusco",986838825,Alianza Bancaria,Ana Morales,VEN2976
+AFF00217,Inversiones Torres,20657540573,RUC20,Inversiones Torres S.A.C.,jorge.gutierrez@hotmail.com,"Av. Javier Prado 458, Arequipa","Av. Universitaria 1000, Cusco",925439346,Referido,Sofia Mendoza,VEN3374
+AFF00218,Distribuidora Mendoza,15433690770,RUC15,Distribuidora Mendoza S.A.C.,sofia.ramirez@gmail.com,"Av. Brasil 1006, Cusco","Av. Arequipa 904, Trujillo",939728143,Evento Comercial,Jorge Ramirez,VEN7656
+AFF00219,Tecnologia Rojas,10207479349,RUC10,Tecnologia Rojas S.A.C.,maria.silva@gmail.com,"Av. Colonial 961, Piura","Av. Colonial 1028, Chiclayo",900667146,Referido,Lucia Morales,VEN2347
+AFF00220,Importaciones Sanchez,10159878673,RUC10,Importaciones Sanchez S.A.C.,paula.silva@corp.com,"Av. Colonial 677, Arequipa","Av. Javier Prado 948, Trujillo",918982996,Marketplace,Jose Ramirez,VEN4747
+AFF00221,Logistica Silva,10917144203,RUC10,Logistica Silva S.A.C.,maria.perez@negocio.pe,"Av. Javier Prado 559, Chiclayo","Av. Brasil 490, Trujillo",924186926,Call Center,Daniela Gutierrez,VEN3955
+AFF00222,Inversiones Sanchez,15709242560,RUC15,Inversiones Sanchez S.A.C.,paula.rodriguez@hotmail.com,"Av. Angamos 966, Chiclayo","Av. Universitaria 249, Lima",950943668,Marketplace,Diego Morales,VEN1745
+AFF00223,Logistica Rodriguez,10263339552,RUC10,Logistica Rodriguez S.A.C.,paula.mendoza@gmail.com,"Av. Colonial 1186, Cusco","Av. La Marina 633, Lima",939492349,Referido,Diego Mendoza,VEN5321
+AFF00224,Soluciones Rodriguez,20383971867,RUC20,Soluciones Rodriguez S.A.C.,ana.torres@gmail.com,"Av. Benavides 632, Arequipa","Av. Benavides 993, Lima",999037448,Evento Comercial,Jose Perez,VEN3425
+AFF00225,Servicios Torres,10322878562,RUC10,Servicios Torres S.A.C.,carlos.rojas@negocio.pe,"Av. Javier Prado 773, Lima","Av. Universitaria 349, Cusco",939130474,Marketplace,Lucia Castro,VEN5412
+AFF00226,Tecnologia Flores,20630649997,RUC20,Tecnologia Flores S.A.C.,jose.torres@gmail.com,"Av. Javier Prado 881, Lima","Av. Angamos 622, Arequipa",927302346,Marketplace,Ana Gutierrez,VEN3525
+AFF00227,Inversiones Vargas,10287996303,RUC10,Inversiones Vargas S.A.C.,pedro.vargas@empresa.pe,"Av. Angamos 284, Cusco","Av. Colonial 481, Cusco",960596679,Alianza Bancaria,Fernando Mendoza,VEN9596
+AFF00228,Servicios Mendoza,10249411985,RUC10,Servicios Mendoza S.A.C.,valeria.diaz@gmail.com,"Av. Javier Prado 1145, Cusco","Av. Angamos 293, Cusco",965220516,Web,Ana Rojas,VEN3985
+AFF00229,Digital Ramirez,15047377483,RUC15,Digital Ramirez S.A.C.,lucia.torres@gmail.com,"Av. Angamos 1194, Lima","Av. Arequipa 908, Lima",906446773,Evento Comercial,Lucia Gomez,VEN6910
+AFF00230,Importaciones Sanchez,20663310109,RUC20,Importaciones Sanchez S.A.C.,carlos.torres@hotmail.com,"Av. Angamos 490, Lima","Av. Universitaria 1049, Arequipa",940117948,Alianza Bancaria,Paula Sanchez,VEN4975
+AFF00231,Logistica Rojas,10283318444,RUC10,Logistica Rojas S.A.C.,valeria.perez@corp.com,"Av. Benavides 574, Chiclayo","Av. Arequipa 1181, Lima",943084449,Referido,Paula Castro,VEN8345
+AFF00232,Inversiones Castro,20417445569,RUC20,Inversiones Castro S.A.C.,fernando.rodriguez@empresa.pe,"Av. Benavides 431, Piura","Av. Brasil 678, Chiclayo",976116149,Referido,Valeria Morales,VEN4845
+AFF00233,Soluciones Gomez,10593261858,RUC10,Soluciones Gomez S.A.C.,diego.castro@corp.com,"Av. Brasil 1096, Trujillo","Av. Colonial 827, Lima",975888610,Call Center,Maria Diaz,VEN8489
+AFF00234,Tecnologia Morales,10976815511,RUC10,Tecnologia Morales S.A.C.,pedro.mendoza@negocio.pe,"Av. Benavides 303, Arequipa","Av. Colonial 785, Arequipa",912970842,Web,Camila Rodriguez,VEN2396
+AFF00235,Logistica Silva,15373617428,RUC15,Logistica Silva S.A.C.,daniela.mendoza@corp.com,"Av. Colonial 160, Cusco","Av. La Marina 120, Chiclayo",989039107,Marketplace,Daniela Mendoza,VEN3473
+AFF00236,Distribuidora Perez,20067652465,RUC20,Distribuidora Perez S.A.C.,valeria.morales@empresa.pe,"Av. La Marina 927, Cusco","Av. Brasil 1005, Chiclayo",938678053,Marketplace,Diego Mendoza,VEN3064
+AFF00237,Inversiones Rojas,20920557107,RUC20,Inversiones Rojas S.A.C.,miguel.torres@gmail.com,"Av. Arequipa 863, Trujillo","Av. Colonial 353, Lima",979450327,Alianza Bancaria,Valeria Morales,VEN9737
+AFF00238,Servicios Rodriguez,20226851371,RUC20,Servicios Rodriguez S.A.C.,pedro.silva@negocio.pe,"Av. Angamos 267, Lima","Av. Arequipa 970, Arequipa",944355532,Call Center,Camila Vargas,VEN7937
+AFF00239,Logistica Perez,15697415449,RUC15,Logistica Perez S.A.C.,maria.morales@hotmail.com,"Av. Colonial 343, Piura","Av. Angamos 325, Lima",932513320,Web,Pedro Vargas,VEN3328
+AFF00240,Tecnologia Diaz,20493217050,RUC20,Tecnologia Diaz S.A.C.,ana.castro@negocio.pe,"Av. Colonial 872, Cusco","Av. La Marina 383, Piura",967617066,Call Center,Paula Diaz,VEN4814
+AFF00241,Retail Gomez,15306420106,RUC15,Retail Gomez S.A.C.,valeria.rojas@hotmail.com,"Av. Arequipa 1168, Arequipa","Av. Benavides 1129, Lima",919107278,Call Center,Maria Sanchez,VEN2386
+AFF00242,Retail Rodriguez,20640804483,RUC20,Retail Rodriguez S.A.C.,miguel.gomez@empresa.pe,"Av. La Marina 474, Trujillo","Av. Javier Prado 415, Trujillo",996091720,Web,Maria Gomez,VEN7763
+AFF00243,Logistica Rojas,15298025255,RUC15,Logistica Rojas S.A.C.,maria.ramirez@negocio.pe,"Av. Javier Prado 1091, Lima","Av. Angamos 578, Lima",929625734,Fuerza de ventas,Ana Flores,VEN9199
+AFF00244,Importaciones Perez,10715129950,RUC10,Importaciones Perez S.A.C.,fernando.silva@gmail.com,"Av. Benavides 659, Piura","Av. Universitaria 878, Trujillo",982821500,Marketplace,Valeria Sanchez,VEN3014
+AFF00245,Distribuidora Flores,10798258896,RUC10,Distribuidora Flores S.A.C.,fernando.ramirez@hotmail.com,"Av. Benavides 772, Lima","Av. La Marina 104, Piura",949648775,Evento Comercial,Sofia Sanchez,VEN2270
+AFF00246,Soluciones Vargas,20086638831,RUC20,Soluciones Vargas S.A.C.,carlos.gomez@gmail.com,"Av. Brasil 140, Trujillo","Av. Colonial 492, Lima",986829904,Marketplace,Fernando Flores,VEN4425
+AFF00247,Servicios Rodriguez,10183854565,RUC10,Servicios Rodriguez S.A.C.,lucia.gomez@empresa.pe,"Av. Brasil 1171, Chiclayo","Av. Universitaria 492, Chiclayo",909666804,Marketplace,Jose Morales,VEN1849
+AFF00248,Logistica Flores,15492643782,RUC15,Logistica Flores S.A.C.,miguel.mendoza@gmail.com,"Av. Angamos 498, Trujillo","Av. Javier Prado 151, Chiclayo",926991306,Fuerza de ventas,Daniela Rojas,VEN8863
+AFF00249,Digital Diaz,15856321230,RUC15,Digital Diaz S.A.C.,diego.rojas@negocio.pe,"Av. Javier Prado 1014, Piura","Av. Javier Prado 275, Lima",993867080,Alianza Bancaria,Sofia Gomez,VEN8075
+AFF00250,Inversiones Mendoza,10100846487,RUC10,Inversiones Mendoza S.A.C.,carlos.vargas@corp.com,"Av. Javier Prado 795, Chiclayo","Av. Arequipa 1029, Piura",931150715,Marketplace,Jorge Vargas,VEN9337
+AFF00251,Logistica Ramirez,15346110155,RUC15,Logistica Ramirez S.A.C.,camila.ramirez@corp.com,"Av. Colonial 696, Trujillo","Av. Arequipa 1160, Piura",961285039,Marketplace,Jose Rodriguez,VEN4297
+AFF00252,Logistica Mendoza,10366953596,RUC10,Logistica Mendoza S.A.C.,daniela.flores@gmail.com,"Av. Benavides 549, Lima","Av. Brasil 571, Cusco",962793721,Fuerza de ventas,Lucia Gomez,VEN6944
+AFF00253,Tecnologia Morales,10001215700,RUC10,Tecnologia Morales S.A.C.,pedro.ramirez@hotmail.com,"Av. Colonial 603, Arequipa","Av. Brasil 144, Arequipa",989063719,Referido,Lucia Torres,VEN8474
+AFF00254,Retail Castro,10331576471,RUC10,Retail Castro S.A.C.,jose.gutierrez@empresa.pe,"Av. Colonial 979, Chiclayo","Av. Brasil 194, Piura",958212621,Alianza Bancaria,Pedro Torres,VEN9011
+AFF00255,Distribuidora Rojas,10777613873,RUC10,Distribuidora Rojas S.A.C.,fernando.rodriguez@negocio.pe,"Av. Benavides 1070, Trujillo","Av. Angamos 174, Arequipa",922833859,Referido,Diego Morales,VEN5170
+AFF00256,Logistica Flores,20072520534,RUC20,Logistica Flores S.A.C.,daniela.castro@empresa.pe,"Av. Angamos 150, Arequipa","Av. Benavides 578, Trujillo",963085679,Fuerza de ventas,Camila Gutierrez,VEN2942
+AFF00257,Tecnologia Ramirez,10353627781,RUC10,Tecnologia Ramirez S.A.C.,jose.silva@empresa.pe,"Av. Angamos 930, Piura","Av. Arequipa 1066, Chiclayo",957132745,Evento Comercial,Miguel Perez,VEN8679
+AFF00258,Importaciones Ramirez,20830849448,RUC20,Importaciones Ramirez S.A.C.,carlos.flores@gmail.com,"Av. Benavides 826, Trujillo","Av. Brasil 958, Cusco",964753079,Web,Jose Diaz,VEN6410
+AFF00259,Tecnologia Gomez,20666892351,RUC20,Tecnologia Gomez S.A.C.,maria.flores@hotmail.com,"Av. Javier Prado 463, Lima","Av. Benavides 154, Arequipa",919322543,Fuerza de ventas,Fernando Sanchez,VEN3815
+AFF00260,Inversiones Silva,15841154098,RUC15,Inversiones Silva S.A.C.,jose.silva@negocio.pe,"Av. La Marina 735, Piura","Av. Brasil 1129, Chiclayo",962010385,Alianza Bancaria,Pedro Ramirez,VEN9043
+AFF00261,Digital Morales,15400693873,RUC15,Digital Morales S.A.C.,lucia.castro@negocio.pe,"Av. Benavides 887, Chiclayo","Av. La Marina 295, Cusco",960818560,Marketplace,Sofia Rodriguez,VEN4559
+AFF00262,Comercial Gomez,15471375741,RUC15,Comercial Gomez S.A.C.,pedro.rojas@negocio.pe,"Av. Angamos 803, Chiclayo","Av. Angamos 498, Cusco",902716440,Marketplace,Ana Vargas,VEN4969
+AFF00263,Comercial Sanchez,20918810125,RUC20,Comercial Sanchez S.A.C.,jorge.rodriguez@empresa.pe,"Av. La Marina 1002, Trujillo","Av. La Marina 543, Chiclayo",906268867,Fuerza de ventas,Luis Sanchez,VEN7399
+AFF00264,Soluciones Sanchez,20300779320,RUC20,Soluciones Sanchez S.A.C.,daniela.perez@gmail.com,"Av. Brasil 297, Chiclayo","Av. La Marina 442, Lima",941351259,Fuerza de ventas,Carlos Flores,VEN4807
+AFF00265,Soluciones Castro,10130602262,RUC10,Soluciones Castro S.A.C.,camila.perez@empresa.pe,"Av. Benavides 308, Chiclayo","Av. La Marina 615, Lima",959669636,Marketplace,Luis Mendoza,VEN6209
+AFF00266,Soluciones Morales,20436536259,RUC20,Soluciones Morales S.A.C.,sofia.perez@negocio.pe,"Av. Brasil 262, Lima","Av. La Marina 867, Cusco",921209597,Referido,Maria Ramirez,VEN3199
+AFF00267,Comercial Mendoza,15370748727,RUC15,Comercial Mendoza S.A.C.,diego.torres@hotmail.com,"Av. Brasil 881, Piura","Av. Colonial 475, Cusco",960490991,Web,Pedro Rojas,VEN9992
+AFF00268,Logistica Gomez,10207372122,RUC10,Logistica Gomez S.A.C.,fernando.sanchez@empresa.pe,"Av. Angamos 873, Arequipa","Av. Benavides 1003, Cusco",957787038,Evento Comercial,Pedro Ramirez,VEN5918
+AFF00269,Soluciones Perez,20551332543,RUC20,Soluciones Perez S.A.C.,paula.torres@gmail.com,"Av. Colonial 1106, Cusco","Av. Angamos 908, Chiclayo",934654093,Alianza Bancaria,Jose Mendoza,VEN3660
+AFF00270,Soluciones Torres,10797737630,RUC10,Soluciones Torres S.A.C.,jorge.mendoza@negocio.pe,"Av. Arequipa 840, Chiclayo","Av. Arequipa 402, Trujillo",969125611,Fuerza de ventas,Daniela Morales,VEN7297
+AFF00271,Inversiones Gutierrez,15790981465,RUC15,Inversiones Gutierrez S.A.C.,jorge.diaz@gmail.com,"Av. Javier Prado 805, Arequipa","Av. Universitaria 529, Chiclayo",933980065,Marketplace,Valeria Morales,VEN5724
+AFF00272,Soluciones Ramirez,20411145152,RUC20,Soluciones Ramirez S.A.C.,pedro.perez@negocio.pe,"Av. Benavides 323, Chiclayo","Av. La Marina 263, Trujillo",901002470,Referido,Lucia Gutierrez,VEN1118
+AFF00273,Inversiones Flores,20590506979,RUC20,Inversiones Flores S.A.C.,paula.gutierrez@empresa.pe,"Av. Colonial 745, Arequipa","Av. Colonial 916, Cusco",969880848,Web,Diego Diaz,VEN1420
+AFF00274,Distribuidora Silva,20159724685,RUC20,Distribuidora Silva S.A.C.,pedro.perez@gmail.com,"Av. Colonial 1009, Arequipa","Av. Benavides 919, Chiclayo",960499989,Marketplace,Diego Perez,VEN7305
+AFF00275,Logistica Sanchez,15678877040,RUC15,Logistica Sanchez S.A.C.,fernando.rodriguez@corp.com,"Av. Brasil 598, Arequipa","Av. La Marina 283, Lima",947199722,Call Center,Fernando Gomez,VEN3016
+AFF00276,Retail Silva,20157068976,RUC20,Retail Silva S.A.C.,diego.castro@negocio.pe,"Av. Brasil 557, Trujillo","Av. Javier Prado 695, Lima",913519513,Call Center,Jorge Sanchez,VEN1027
+AFF00277,Retail Silva,15058933675,RUC15,Retail Silva S.A.C.,sofia.gomez@negocio.pe,"Av. Colonial 396, Trujillo","Av. Brasil 1123, Chiclayo",946168753,Marketplace,Jorge Perez,VEN3022
+AFF00278,Comercial Mendoza,15974847393,RUC15,Comercial Mendoza S.A.C.,pedro.silva@hotmail.com,"Av. Benavides 902, Trujillo","Av. La Marina 144, Piura",934433072,Web,Sofia Morales,VEN9978
+AFF00279,Importaciones Torres,15037809365,RUC15,Importaciones Torres S.A.C.,fernando.morales@hotmail.com,"Av. Brasil 118, Trujillo","Av. Javier Prado 402, Cusco",994890910,Alianza Bancaria,Paula Ramirez,VEN6545
+AFF00280,Logistica Silva,20417213351,RUC20,Logistica Silva S.A.C.,jorge.gutierrez@negocio.pe,"Av. Universitaria 1011, Trujillo","Av. Arequipa 345, Lima",904650552,Marketplace,Luis Gutierrez,VEN2549
+AFF00281,Retail Silva,20146450097,RUC20,Retail Silva S.A.C.,lucia.castro@corp.com,"Av. Benavides 230, Piura","Av. Javier Prado 524, Chiclayo",981515811,Web,Carlos Castro,VEN3641
+AFF00282,Retail Mendoza,10580953549,RUC10,Retail Mendoza S.A.C.,carlos.torres@empresa.pe,"Av. Benavides 386, Piura","Av. Benavides 740, Piura",999656600,Web,Valeria Perez,VEN5910
+AFF00283,Tecnologia Sanchez,10962316023,RUC10,Tecnologia Sanchez S.A.C.,lucia.castro@negocio.pe,"Av. La Marina 1197, Arequipa","Av. Javier Prado 651, Chiclayo",961368641,Evento Comercial,Fernando Gomez,VEN8104
+AFF00284,Soluciones Ramirez,15060115063,RUC15,Soluciones Ramirez S.A.C.,diego.gutierrez@gmail.com,"Av. Javier Prado 872, Arequipa","Av. Angamos 315, Lima",917384578,Alianza Bancaria,Miguel Rodriguez,VEN5440
+AFF00285,Comercial Sanchez,20003718675,RUC20,Comercial Sanchez S.A.C.,jorge.vargas@corp.com,"Av. La Marina 358, Arequipa","Av. Angamos 647, Lima",996376444,Referido,Jose Ramirez,VEN8678
+AFF00286,Servicios Gomez,20295792603,RUC20,Servicios Gomez S.A.C.,diego.silva@hotmail.com,"Av. Javier Prado 438, Piura","Av. Arequipa 273, Chiclayo",929809691,Call Center,Luis Sanchez,VEN9437
+AFF00287,Logistica Rodriguez,20986469777,RUC20,Logistica Rodriguez S.A.C.,camila.torres@corp.com,"Av. Brasil 458, Lima","Av. Colonial 373, Piura",930419368,Evento Comercial,Ana Diaz,VEN2931
+AFF00288,Digital Silva,15222752396,RUC15,Digital Silva S.A.C.,ana.mendoza@negocio.pe,"Av. Arequipa 828, Lima","Av. Benavides 772, Trujillo",930813140,Alianza Bancaria,Fernando Mendoza,VEN3518
+AFF00289,Logistica Rodriguez,15141623241,RUC15,Logistica Rodriguez S.A.C.,miguel.gomez@hotmail.com,"Av. Colonial 988, Lima","Av. Colonial 506, Lima",910379114,Marketplace,Fernando Sanchez,VEN5354
+AFF00290,Comercial Rodriguez,10457737859,RUC10,Comercial Rodriguez S.A.C.,jorge.rodriguez@hotmail.com,"Av. Colonial 1124, Lima","Av. Brasil 206, Chiclayo",984504204,Alianza Bancaria,Maria Gomez,VEN3498
+AFF00291,Digital Sanchez,20527892817,RUC20,Digital Sanchez S.A.C.,maria.morales@hotmail.com,"Av. Brasil 346, Arequipa","Av. Angamos 178, Trujillo",999460043,Marketplace,Lucia Torres,VEN4791
+AFF00292,Comercial Perez,10345632234,RUC10,Comercial Perez S.A.C.,diego.mendoza@gmail.com,"Av. Colonial 534, Trujillo","Av. Benavides 673, Piura",911933005,Evento Comercial,Ana Rodriguez,VEN3134
+AFF00293,Digital Mendoza,15387562250,RUC15,Digital Mendoza S.A.C.,maria.rodriguez@hotmail.com,"Av. Brasil 1012, Lima","Av. Javier Prado 802, Trujillo",979270152,Evento Comercial,Maria Perez,VEN6690
+AFF00294,Comercial Gutierrez,15479049505,RUC15,Comercial Gutierrez S.A.C.,jose.ramirez@hotmail.com,"Av. Angamos 1113, Chiclayo","Av. Javier Prado 438, Cusco",973742112,Marketplace,Ana Diaz,VEN1145
+AFF00295,Importaciones Mendoza,20475327510,RUC20,Importaciones Mendoza S.A.C.,sofia.ramirez@empresa.pe,"Av. La Marina 653, Lima","Av. Brasil 530, Piura",916693982,Web,Ana Sanchez,VEN7690
+AFF00296,Tecnologia Silva,20296037220,RUC20,Tecnologia Silva S.A.C.,maria.morales@corp.com,"Av. Brasil 1005, Arequipa","Av. Colonial 650, Arequipa",958712739,Fuerza de ventas,Jorge Sanchez,VEN9125
+AFF00297,Importaciones Gomez,10481591238,RUC10,Importaciones Gomez S.A.C.,jorge.sanchez@negocio.pe,"Av. Brasil 1031, Chiclayo","Av. Angamos 305, Chiclayo",957863087,Marketplace,Pedro Gomez,VEN1716
+AFF00298,Importaciones Vargas,10201609917,RUC10,Importaciones Vargas S.A.C.,diego.silva@corp.com,"Av. Benavides 434, Trujillo","Av. Colonial 1080, Arequipa",925250051,Evento Comercial,Luis Torres,VEN7804
+AFF00299,Soluciones Gomez,10022332966,RUC10,Soluciones Gomez S.A.C.,maria.vargas@empresa.pe,"Av. Colonial 256, Piura","Av. Colonial 342, Trujillo",999861556,Web,Lucia Gomez,VEN5940
+AFF00300,Importaciones Flores,20831969870,RUC20,Importaciones Flores S.A.C.,carlos.silva@hotmail.com,"Av. Angamos 1014, Chiclayo","Av. Benavides 237, Lima",959209133,Call Center,Jose Gutierrez,VEN8885
+AFF00301,Servicios Diaz,20966199355,RUC20,Servicios Diaz S.A.C.,paula.rojas@negocio.pe,"Av. Brasil 278, Arequipa","Av. Colonial 105, Arequipa",990599038,Evento Comercial,Sofia Castro,VEN3283
+AFF00302,Inversiones Flores,15485942271,RUC15,Inversiones Flores S.A.C.,jose.castro@gmail.com,"Av. Javier Prado 251, Cusco","Av. La Marina 161, Arequipa",930058117,Marketplace,Carlos Morales,VEN9641
+AFF00303,Inversiones Silva,20947460106,RUC20,Inversiones Silva S.A.C.,lucia.rojas@negocio.pe,"Av. Benavides 628, Piura","Av. Universitaria 565, Cusco",992039740,Call Center,Lucia Perez,VEN4009
+AFF00304,Tecnologia Gomez,20960646430,RUC20,Tecnologia Gomez S.A.C.,camila.sanchez@gmail.com,"Av. Javier Prado 842, Piura","Av. Colonial 157, Arequipa",925057356,Fuerza de ventas,Daniela Torres,VEN4937
+AFF00305,Inversiones Morales,15050940039,RUC15,Inversiones Morales S.A.C.,valeria.castro@empresa.pe,"Av. La Marina 299, Trujillo","Av. Angamos 1131, Lima",957074801,Marketplace,Pedro Flores,VEN8587
+AFF00306,Tecnologia Flores,10807886719,RUC10,Tecnologia Flores S.A.C.,diego.vargas@corp.com,"Av. Angamos 181, Chiclayo","Av. Angamos 589, Arequipa",996959007,Referido,Jose Flores,VEN9964
+AFF00307,Logistica Sanchez,10441205307,RUC10,Logistica Sanchez S.A.C.,fernando.ramirez@hotmail.com,"Av. Javier Prado 1099, Lima","Av. Colonial 687, Cusco",946645630,Call Center,Paula Ramirez,VEN9289
+AFF00308,Digital Castro,15286667280,RUC15,Digital Castro S.A.C.,maria.ramirez@gmail.com,"Av. Brasil 895, Cusco","Av. Javier Prado 814, Cusco",945811193,Call Center,Jorge Rodriguez,VEN4268
+AFF00309,Digital Perez,15339474201,RUC15,Digital Perez S.A.C.,paula.rodriguez@corp.com,"Av. Angamos 227, Trujillo","Av. Angamos 1069, Arequipa",908962600,Call Center,Pedro Flores,VEN2338
+AFF00310,Inversiones Vargas,15844281084,RUC15,Inversiones Vargas S.A.C.,valeria.rodriguez@negocio.pe,"Av. La Marina 994, Trujillo","Av. Angamos 120, Piura",975066399,Marketplace,Pedro Flores,VEN6185
+AFF00311,Logistica Sanchez,10141819450,RUC10,Logistica Sanchez S.A.C.,fernando.silva@corp.com,"Av. Javier Prado 174, Arequipa","Av. Brasil 960, Chiclayo",951339950,Evento Comercial,Jose Sanchez,VEN6960
+AFF00312,Importaciones Vargas,10338149438,RUC10,Importaciones Vargas S.A.C.,daniela.rojas@negocio.pe,"Av. Colonial 462, Piura","Av. La Marina 992, Cusco",926667990,Fuerza de ventas,Diego Gomez,VEN2700
+AFF00313,Inversiones Torres,10664479045,RUC10,Inversiones Torres S.A.C.,ana.sanchez@hotmail.com,"Av. Benavides 880, Lima","Av. Brasil 1061, Lima",937496739,Evento Comercial,Valeria Silva,VEN4668
+AFF00314,Distribuidora Silva,20282874294,RUC20,Distribuidora Silva S.A.C.,carlos.perez@corp.com,"Av. Colonial 786, Arequipa","Av. Angamos 595, Piura",991688516,Marketplace,Jose Gutierrez,VEN3846
+AFF00315,Soluciones Gomez,15954085678,RUC15,Soluciones Gomez S.A.C.,miguel.silva@gmail.com,"Av. Arequipa 995, Lima","Av. La Marina 156, Piura",979037146,Referido,Lucia Flores,VEN4056
+AFF00316,Comercial Sanchez,10621878320,RUC10,Comercial Sanchez S.A.C.,luis.mendoza@corp.com,"Av. Javier Prado 327, Cusco","Av. Javier Prado 319, Arequipa",928043834,Fuerza de ventas,Jose Sanchez,VEN7778
+AFF00317,Distribuidora Flores,10462486412,RUC10,Distribuidora Flores S.A.C.,lucia.sanchez@negocio.pe,"Av. Arequipa 424, Piura","Av. Universitaria 349, Arequipa",965572380,Web,Ana Gomez,VEN4600
+AFF00318,Soluciones Ramirez,10792493527,RUC10,Soluciones Ramirez S.A.C.,paula.castro@hotmail.com,"Av. Brasil 675, Cusco","Av. Javier Prado 738, Arequipa",979484786,Alianza Bancaria,Jorge Mendoza,VEN7275
+AFF00319,Importaciones Gutierrez,15138848924,RUC15,Importaciones Gutierrez S.A.C.,camila.castro@empresa.pe,"Av. Angamos 480, Trujillo","Av. Brasil 248, Arequipa",963713034,Evento Comercial,Carlos Gomez,VEN6268
+AFF00320,Inversiones Flores,10536512688,RUC10,Inversiones Flores S.A.C.,luis.diaz@empresa.pe,"Av. Brasil 503, Lima","Av. Benavides 1121, Lima",994113352,Marketplace,Daniela Sanchez,VEN1076
+AFF00321,Distribuidora Gutierrez,15284890600,RUC15,Distribuidora Gutierrez S.A.C.,daniela.morales@empresa.pe,"Av. Angamos 263, Piura","Av. Colonial 1111, Piura",902946989,Fuerza de ventas,Valeria Ramirez,VEN1479
+AFF00322,Comercial Ramirez,10001364119,RUC10,Comercial Ramirez S.A.C.,camila.silva@gmail.com,"Av. Javier Prado 198, Trujillo","Av. Javier Prado 640, Trujillo",967369513,Web,Carlos Mendoza,VEN7771
+AFF00323,Servicios Flores,20415569372,RUC20,Servicios Flores S.A.C.,miguel.gutierrez@corp.com,"Av. Brasil 521, Chiclayo","Av. Javier Prado 253, Cusco",900281125,Alianza Bancaria,Valeria Morales,VEN9420
+AFF00324,Servicios Ramirez,15734159239,RUC15,Servicios Ramirez S.A.C.,pedro.gutierrez@negocio.pe,"Av. La Marina 729, Piura","Av. Javier Prado 401, Cusco",987281064,Referido,Jorge Torres,VEN2938
+AFF00325,Inversiones Rodriguez,20041550206,RUC20,Inversiones Rodriguez S.A.C.,daniela.torres@corp.com,"Av. Universitaria 1184, Piura","Av. Benavides 1162, Cusco",910211852,Alianza Bancaria,Valeria Torres,VEN2655
+AFF00326,Digital Ramirez,15267317822,RUC15,Digital Ramirez S.A.C.,pedro.flores@gmail.com,"Av. Javier Prado 479, Piura","Av. Benavides 725, Chiclayo",923018104,Referido,Valeria Morales,VEN1341
+AFF00327,Comercial Diaz,10981703408,RUC10,Comercial Diaz S.A.C.,paula.gomez@empresa.pe,"Av. Brasil 1175, Piura","Av. La Marina 400, Lima",908343562,Call Center,Ana Silva,VEN1222
+AFF00328,Soluciones Sanchez,15335688425,RUC15,Soluciones Sanchez S.A.C.,carlos.rodriguez@hotmail.com,"Av. Colonial 1119, Lima","Av. Brasil 982, Trujillo",920931265,Call Center,Daniela Silva,VEN9632
+AFF00329,Logistica Diaz,10268349305,RUC10,Logistica Diaz S.A.C.,diego.silva@empresa.pe,"Av. Universitaria 325, Lima","Av. Benavides 401, Cusco",965251402,Call Center,Maria Castro,VEN1670
+AFF00330,Tecnologia Rodriguez,10250346023,RUC10,Tecnologia Rodriguez S.A.C.,valeria.gutierrez@hotmail.com,"Av. Angamos 265, Trujillo","Av. Brasil 165, Cusco",992633989,Alianza Bancaria,Jose Gomez,VEN6091
+AFF00331,Importaciones Castro,10563561153,RUC10,Importaciones Castro S.A.C.,luis.ramirez@negocio.pe,"Av. Javier Prado 383, Piura","Av. Benavides 741, Piura",997444405,Evento Comercial,Fernando Rojas,VEN7896
+AFF00332,Comercial Vargas,10763251552,RUC10,Comercial Vargas S.A.C.,jorge.rodriguez@corp.com,"Av. Benavides 211, Lima","Av. Arequipa 653, Chiclayo",915856815,Alianza Bancaria,Jorge Sanchez,VEN1868
+AFF00333,Soluciones Gomez,20217426833,RUC20,Soluciones Gomez S.A.C.,carlos.gutierrez@gmail.com,"Av. Arequipa 413, Piura","Av. Javier Prado 1164, Lima",921053924,Web,Paula Diaz,VEN4849
+AFF00334,Logistica Ramirez,20264611017,RUC20,Logistica Ramirez S.A.C.,sofia.rodriguez@empresa.pe,"Av. Javier Prado 1109, Trujillo","Av. Universitaria 901, Cusco",961440450,Referido,Pedro Vargas,VEN1558
+AFF00335,Retail Castro,20664931840,RUC20,Retail Castro S.A.C.,lucia.flores@corp.com,"Av. Javier Prado 457, Chiclayo","Av. La Marina 820, Chiclayo",973772733,Evento Comercial,Pedro Flores,VEN8925
+AFF00336,Comercial Perez,15961756265,RUC15,Comercial Perez S.A.C.,camila.diaz@hotmail.com,"Av. Brasil 297, Chiclayo","Av. Javier Prado 1122, Chiclayo",947987281,Call Center,Jorge Gomez,VEN7882
+AFF00337,Importaciones Sanchez,10020743601,RUC10,Importaciones Sanchez S.A.C.,maria.morales@corp.com,"Av. Brasil 500, Trujillo","Av. Benavides 996, Chiclayo",922188156,Marketplace,Fernando Castro,VEN2576
+AFF00338,Logistica Rojas,10010758369,RUC10,Logistica Rojas S.A.C.,paula.torres@empresa.pe,"Av. Colonial 382, Lima","Av. Benavides 975, Chiclayo",930072126,Referido,Pedro Diaz,VEN1369
+AFF00339,Digital Perez,10828338125,RUC10,Digital Perez S.A.C.,sofia.silva@corp.com,"Av. Javier Prado 1064, Trujillo","Av. Arequipa 166, Trujillo",942802837,Fuerza de ventas,Valeria Castro,VEN4860
+AFF00340,Tecnologia Morales,15099770995,RUC15,Tecnologia Morales S.A.C.,luis.mendoza@gmail.com,"Av. Javier Prado 172, Cusco","Av. Brasil 817, Cusco",947829071,Alianza Bancaria,Paula Rodriguez,VEN7215
+AFF00341,Soluciones Flores,20604331751,RUC20,Soluciones Flores S.A.C.,maria.mendoza@negocio.pe,"Av. Arequipa 587, Arequipa","Av. Javier Prado 120, Arequipa",947850882,Fuerza de ventas,Camila Flores,VEN2255
+AFF00342,Tecnologia Rojas,10110362264,RUC10,Tecnologia Rojas S.A.C.,maria.sanchez@hotmail.com,"Av. Benavides 831, Arequipa","Av. Benavides 719, Trujillo",972652650,Call Center,Luis Gomez,VEN8966
+AFF00343,Logistica Gomez,15098535177,RUC15,Logistica Gomez S.A.C.,ana.torres@gmail.com,"Av. Benavides 169, Trujillo","Av. Universitaria 886, Trujillo",980264830,Web,Fernando Sanchez,VEN7214
+AFF00344,Comercial Flores,10656079973,RUC10,Comercial Flores S.A.C.,miguel.gutierrez@corp.com,"Av. Angamos 975, Chiclayo","Av. Arequipa 323, Piura",937689455,Alianza Bancaria,Pedro Gutierrez,VEN5261
+AFF00345,Digital Ramirez,10949292629,RUC10,Digital Ramirez S.A.C.,valeria.flores@empresa.pe,"Av. Universitaria 613, Chiclayo","Av. Arequipa 354, Trujillo",953214449,Call Center,Jorge Perez,VEN4569
+AFF00346,Importaciones Rodriguez,15092630172,RUC15,Importaciones Rodriguez S.A.C.,paula.rodriguez@corp.com,"Av. Arequipa 576, Lima","Av. Arequipa 477, Chiclayo",954352999,Fuerza de ventas,Sofia Sanchez,VEN6789
+AFF00347,Tecnologia Rodriguez,20763045233,RUC20,Tecnologia Rodriguez S.A.C.,daniela.gomez@gmail.com,"Av. Colonial 837, Trujillo","Av. Angamos 867, Cusco",992032151,Web,Daniela Mendoza,VEN6129
+AFF00348,Retail Diaz,20777793561,RUC20,Retail Diaz S.A.C.,luis.gomez@corp.com,"Av. Angamos 348, Piura","Av. Arequipa 1067, Chiclayo",954282227,Referido,Sofia Diaz,VEN4782
+AFF00349,Soluciones Vargas,15396494050,RUC15,Soluciones Vargas S.A.C.,camila.sanchez@negocio.pe,"Av. Brasil 356, Piura","Av. Brasil 934, Chiclayo",951223049,Alianza Bancaria,Paula Diaz,VEN9096
+AFF00350,Inversiones Perez,20811414774,RUC20,Inversiones Perez S.A.C.,maria.rodriguez@hotmail.com,"Av. Javier Prado 371, Piura","Av. Angamos 964, Trujillo",916223836,Fuerza de ventas,Ana Silva,VEN1741
+AFF00351,Comercial Diaz,10734448241,RUC10,Comercial Diaz S.A.C.,lucia.morales@corp.com,"Av. Colonial 1028, Cusco","Av. Colonial 998, Arequipa",955902358,Alianza Bancaria,Luis Rodriguez,VEN9326
+AFF00352,Distribuidora Ramirez,15237909874,RUC15,Distribuidora Ramirez S.A.C.,miguel.diaz@hotmail.com,"Av. Javier Prado 689, Trujillo","Av. Benavides 998, Arequipa",982997961,Web,Diego Gomez,VEN9334
+AFF00353,Importaciones Silva,10099570802,RUC10,Importaciones Silva S.A.C.,daniela.morales@negocio.pe,"Av. Universitaria 324, Chiclayo","Av. Javier Prado 1010, Cusco",940126987,Web,Fernando Rojas,VEN2218
+AFF00354,Retail Sanchez,15134760680,RUC15,Retail Sanchez S.A.C.,maria.mendoza@gmail.com,"Av. Arequipa 603, Arequipa","Av. Angamos 550, Chiclayo",914414160,Alianza Bancaria,Diego Torres,VEN4509
+AFF00355,Tecnologia Silva,10446706662,RUC10,Tecnologia Silva S.A.C.,camila.vargas@hotmail.com,"Av. Universitaria 1093, Cusco","Av. Angamos 831, Piura",940187293,Marketplace,Lucia Mendoza,VEN7960
+AFF00356,Tecnologia Ramirez,10196331888,RUC10,Tecnologia Ramirez S.A.C.,daniela.sanchez@corp.com,"Av. Brasil 937, Lima","Av. Colonial 635, Chiclayo",933439273,Evento Comercial,Sofia Perez,VEN1747
+AFF00357,Inversiones Gomez,15428571961,RUC15,Inversiones Gomez S.A.C.,carlos.morales@empresa.pe,"Av. Colonial 229, Chiclayo","Av. Arequipa 1162, Arequipa",931158289,Referido,Carlos Gutierrez,VEN7773
+AFF00358,Soluciones Perez,10520875570,RUC10,Soluciones Perez S.A.C.,valeria.ramirez@empresa.pe,"Av. Javier Prado 873, Chiclayo","Av. Angamos 368, Chiclayo",988057707,Alianza Bancaria,Carlos Torres,VEN3487
+AFF00359,Digital Vargas,10771633502,RUC10,Digital Vargas S.A.C.,pedro.gomez@negocio.pe,"Av. Universitaria 979, Lima","Av. Brasil 932, Piura",922753979,Evento Comercial,Miguel Sanchez,VEN9955
+AFF00360,Logistica Diaz,20129323563,RUC20,Logistica Diaz S.A.C.,luis.gomez@hotmail.com,"Av. Javier Prado 389, Cusco","Av. Benavides 1171, Chiclayo",987044780,Marketplace,Lucia Torres,VEN7660
+AFF00361,Servicios Castro,10225449244,RUC10,Servicios Castro S.A.C.,luis.mendoza@hotmail.com,"Av. Arequipa 431, Piura","Av. Javier Prado 440, Arequipa",949041847,Alianza Bancaria,Maria Castro,VEN7850
+AFF00362,Soluciones Gutierrez,15019782385,RUC15,Soluciones Gutierrez S.A.C.,lucia.rodriguez@corp.com,"Av. Colonial 1163, Piura","Av. Universitaria 1066, Cusco",923799174,Referido,Valeria Rojas,VEN7820
+AFF00363,Distribuidora Sanchez,10109316530,RUC10,Distribuidora Sanchez S.A.C.,fernando.diaz@corp.com,"Av. Brasil 806, Chiclayo","Av. Arequipa 494, Trujillo",929473795,Marketplace,Lucia Gomez,VEN4319
+AFF00364,Importaciones Perez,10512151563,RUC10,Importaciones Perez S.A.C.,miguel.gutierrez@hotmail.com,"Av. Brasil 287, Piura","Av. La Marina 393, Arequipa",940091844,Referido,Paula Torres,VEN9198
+AFF00365,Importaciones Silva,10237738306,RUC10,Importaciones Silva S.A.C.,pedro.rodriguez@negocio.pe,"Av. Benavides 1103, Chiclayo","Av. Universitaria 346, Piura",986188734,Alianza Bancaria,Miguel Morales,VEN4129
+AFF00366,Tecnologia Perez,15399131539,RUC15,Tecnologia Perez S.A.C.,miguel.rojas@empresa.pe,"Av. Benavides 915, Lima","Av. Universitaria 661, Chiclayo",905074641,Marketplace,Carlos Diaz,VEN9938
+AFF00367,Servicios Silva,10008178148,RUC10,Servicios Silva S.A.C.,ana.vargas@corp.com,"Av. Universitaria 497, Chiclayo","Av. Arequipa 781, Chiclayo",983795959,Call Center,Ana Flores,VEN7821
+AFF00368,Tecnologia Rojas,20608570421,RUC20,Tecnologia Rojas S.A.C.,daniela.rodriguez@empresa.pe,"Av. Javier Prado 799, Cusco","Av. Javier Prado 1048, Lima",910715977,Web,Carlos Ramirez,VEN7136
+AFF00369,Tecnologia Rodriguez,15072869171,RUC15,Tecnologia Rodriguez S.A.C.,ana.castro@corp.com,"Av. Colonial 947, Arequipa","Av. Brasil 658, Arequipa",912624536,Call Center,Valeria Rodriguez,VEN3793
+AFF00370,Retail Gutierrez,10951594662,RUC10,Retail Gutierrez S.A.C.,diego.morales@hotmail.com,"Av. Universitaria 546, Cusco","Av. Universitaria 164, Lima",956443569,Referido,Miguel Gomez,VEN2713
+AFF00371,Digital Vargas,20391439131,RUC20,Digital Vargas S.A.C.,lucia.gutierrez@corp.com,"Av. Angamos 917, Cusco","Av. Brasil 617, Chiclayo",933639879,Alianza Bancaria,Carlos Vargas,VEN2767
+AFF00372,Distribuidora Gutierrez,15425511356,RUC15,Distribuidora Gutierrez S.A.C.,pedro.diaz@gmail.com,"Av. Javier Prado 733, Arequipa","Av. Colonial 1039, Cusco",910183022,Fuerza de ventas,Jose Rodriguez,VEN5009
+AFF00373,Soluciones Gutierrez,10683434669,RUC10,Soluciones Gutierrez S.A.C.,jorge.silva@gmail.com,"Av. Angamos 363, Trujillo","Av. La Marina 918, Trujillo",988743047,Alianza Bancaria,Fernando Morales,VEN1440
+AFF00374,Comercial Torres,10812350530,RUC10,Comercial Torres S.A.C.,sofia.rodriguez@empresa.pe,"Av. Angamos 290, Trujillo","Av. Angamos 468, Cusco",913642913,Alianza Bancaria,Paula Torres,VEN2743
+AFF00375,Inversiones Castro,15837648115,RUC15,Inversiones Castro S.A.C.,fernando.perez@gmail.com,"Av. Universitaria 970, Trujillo","Av. Javier Prado 1022, Piura",934353795,Call Center,Paula Sanchez,VEN2310
+AFF00376,Distribuidora Perez,10097256844,RUC10,Distribuidora Perez S.A.C.,ana.gomez@corp.com,"Av. Colonial 616, Cusco","Av. Colonial 706, Lima",951303653,Fuerza de ventas,Paula Vargas,VEN9704
+AFF00377,Servicios Flores,20315114834,RUC20,Servicios Flores S.A.C.,sofia.mendoza@empresa.pe,"Av. Arequipa 400, Piura","Av. Javier Prado 882, Piura",990974092,Marketplace,Fernando Perez,VEN2298
+AFF00378,Importaciones Ramirez,15975965760,RUC15,Importaciones Ramirez S.A.C.,paula.torres@corp.com,"Av. Arequipa 916, Arequipa","Av. Universitaria 658, Lima",940412593,Web,Daniela Ramirez,VEN4683
+AFF00379,Distribuidora Flores,10726764455,RUC10,Distribuidora Flores S.A.C.,paula.mendoza@empresa.pe,"Av. Benavides 410, Cusco","Av. Benavides 531, Piura",966208965,Referido,Carlos Flores,VEN2361
+AFF00380,Tecnologia Rojas,10753744156,RUC10,Tecnologia Rojas S.A.C.,daniela.castro@negocio.pe,"Av. Brasil 868, Piura","Av. La Marina 875, Piura",991321287,Marketplace,Carlos Gutierrez,VEN7571
+AFF00381,Inversiones Vargas,20474533189,RUC20,Inversiones Vargas S.A.C.,diego.rojas@negocio.pe,"Av. Universitaria 1020, Arequipa","Av. La Marina 919, Trujillo",908766054,Call Center,Jorge Torres,VEN7722
+AFF00382,Servicios Flores,10661695793,RUC10,Servicios Flores S.A.C.,sofia.rodriguez@gmail.com,"Av. Angamos 1147, Arequipa","Av. La Marina 1037, Trujillo",972471100,Alianza Bancaria,Paula Sanchez,VEN8555
+AFF00383,Servicios Perez,15269795163,RUC15,Servicios Perez S.A.C.,lucia.torres@gmail.com,"Av. Angamos 1164, Cusco","Av. Angamos 244, Cusco",998576974,Evento Comercial,Fernando Morales,VEN1979
+AFF00384,Digital Gutierrez,15887039647,RUC15,Digital Gutierrez S.A.C.,maria.rodriguez@gmail.com,"Av. La Marina 850, Cusco","Av. Colonial 390, Arequipa",972060842,Referido,Miguel Gutierrez,VEN6610
+AFF00385,Tecnologia Ramirez,15634220150,RUC15,Tecnologia Ramirez S.A.C.,camila.diaz@hotmail.com,"Av. Universitaria 1073, Chiclayo","Av. Benavides 703, Arequipa",976123602,Referido,Camila Morales,VEN3430
+AFF00386,Logistica Sanchez,20035854996,RUC20,Logistica Sanchez S.A.C.,diego.rojas@hotmail.com,"Av. Benavides 459, Cusco","Av. Angamos 129, Chiclayo",993322776,Referido,Camila Castro,VEN9172
+AFF00387,Retail Gomez,15560787873,RUC15,Retail Gomez S.A.C.,ana.castro@empresa.pe,"Av. Javier Prado 214, Cusco","Av. Brasil 601, Trujillo",971982719,Referido,Maria Flores,VEN5546
+AFF00388,Comercial Flores,10779913227,RUC10,Comercial Flores S.A.C.,paula.vargas@gmail.com,"Av. Brasil 1079, Lima","Av. Benavides 270, Cusco",915245581,Call Center,Maria Rojas,VEN4191
+AFF00389,Retail Torres,20864076415,RUC20,Retail Torres S.A.C.,valeria.sanchez@empresa.pe,"Av. Universitaria 1130, Trujillo","Av. Benavides 328, Arequipa",943941043,Evento Comercial,Valeria Ramirez,VEN8261
+AFF00390,Digital Torres,15651772535,RUC15,Digital Torres S.A.C.,maria.sanchez@corp.com,"Av. La Marina 763, Arequipa","Av. Brasil 911, Arequipa",986199677,Referido,Valeria Mendoza,VEN4747
+AFF00391,Inversiones Perez,15483133744,RUC15,Inversiones Perez S.A.C.,jorge.gutierrez@negocio.pe,"Av. Colonial 386, Cusco","Av. Universitaria 139, Chiclayo",926280435,Marketplace,Daniela Perez,VEN4267
+AFF00392,Logistica Torres,10642017959,RUC10,Logistica Torres S.A.C.,ana.gutierrez@empresa.pe,"Av. Angamos 221, Lima","Av. Arequipa 801, Trujillo",954248097,Evento Comercial,Jorge Morales,VEN3486
+AFF00393,Distribuidora Silva,10555435658,RUC10,Distribuidora Silva S.A.C.,carlos.rodriguez@empresa.pe,"Av. Benavides 539, Arequipa","Av. Colonial 1059, Arequipa",943672701,Call Center,Luis Silva,VEN8001
+AFF00394,Digital Flores,15878093599,RUC15,Digital Flores S.A.C.,diego.gutierrez@gmail.com,"Av. Javier Prado 288, Piura","Av. Javier Prado 1189, Arequipa",978096977,Call Center,Paula Ramirez,VEN5536
+AFF00395,Digital Ramirez,15487606356,RUC15,Digital Ramirez S.A.C.,daniela.mendoza@gmail.com,"Av. Angamos 138, Lima","Av. Brasil 760, Cusco",918575628,Referido,Carlos Castro,VEN3500
+AFF00396,Soluciones Sanchez,10721068759,RUC10,Soluciones Sanchez S.A.C.,diego.silva@hotmail.com,"Av. Brasil 720, Arequipa","Av. Angamos 655, Arequipa",992318483,Call Center,Diego Mendoza,VEN4417
+AFF00397,Logistica Morales,15041751955,RUC15,Logistica Morales S.A.C.,maria.rodriguez@corp.com,"Av. Colonial 748, Cusco","Av. Brasil 530, Lima",973214084,Evento Comercial,Pedro Gomez,VEN2639
+AFF00398,Distribuidora Perez,15330962768,RUC15,Distribuidora Perez S.A.C.,paula.perez@hotmail.com,"Av. Brasil 463, Piura","Av. Arequipa 362, Piura",916708863,Call Center,Miguel Morales,VEN3580
+AFF00399,Distribuidora Mendoza,15199781811,RUC15,Distribuidora Mendoza S.A.C.,paula.torres@empresa.pe,"Av. Colonial 158, Lima","Av. Colonial 158, Cusco",908903551,Fuerza de ventas,Valeria Castro,VEN6712
+AFF00400,Tecnologia Rodriguez,10091498516,RUC10,Tecnologia Rodriguez S.A.C.,carlos.ramirez@empresa.pe,"Av. Colonial 297, Cusco","Av. Benavides 501, Arequipa",921920048,Fuerza de ventas,Paula Vargas,VEN5092
+AFF00401,Importaciones Diaz,10273745592,RUC10,Importaciones Diaz S.A.C.,jose.flores@gmail.com,"Av. Angamos 198, Arequipa","Av. La Marina 129, Arequipa",968230481,Evento Comercial,Daniela Flores,VEN7646
+AFF00402,Logistica Gutierrez,15942476539,RUC15,Logistica Gutierrez S.A.C.,lucia.ramirez@corp.com,"Av. Benavides 297, Chiclayo","Av. Colonial 1163, Trujillo",903691241,Alianza Bancaria,Diego Gutierrez,VEN5844
+AFF00403,Comercial Torres,10834908539,RUC10,Comercial Torres S.A.C.,pedro.rodriguez@empresa.pe,"Av. La Marina 1186, Piura","Av. Arequipa 1191, Trujillo",956911668,Web,Sofia Gutierrez,VEN3491
+AFF00404,Tecnologia Perez,20968299299,RUC20,Tecnologia Perez S.A.C.,paula.vargas@gmail.com,"Av. Universitaria 738, Arequipa","Av. Javier Prado 221, Cusco",914199931,Call Center,Diego Rodriguez,VEN7406
+AFF00405,Tecnologia Gutierrez,20180928179,RUC20,Tecnologia Gutierrez S.A.C.,jose.torres@empresa.pe,"Av. Arequipa 340, Piura","Av. Universitaria 1173, Lima",975248561,Evento Comercial,Fernando Rodriguez,VEN6593
+AFF00406,Retail Gomez,15908264178,RUC15,Retail Gomez S.A.C.,paula.gutierrez@gmail.com,"Av. Colonial 594, Chiclayo","Av. Benavides 985, Cusco",901787963,Marketplace,Valeria Torres,VEN5116
+AFF00407,Retail Silva,15018245617,RUC15,Retail Silva S.A.C.,paula.rojas@negocio.pe,"Av. Arequipa 320, Piura","Av. Javier Prado 294, Lima",992576870,Marketplace,Jorge Diaz,VEN8212
+AFF00408,Tecnologia Mendoza,15559867605,RUC15,Tecnologia Mendoza S.A.C.,carlos.sanchez@negocio.pe,"Av. Arequipa 1035, Trujillo","Av. Colonial 804, Trujillo",992404927,Web,Diego Gomez,VEN9966
+AFF00409,Servicios Sanchez,20343888367,RUC20,Servicios Sanchez S.A.C.,sofia.flores@negocio.pe,"Av. Colonial 1118, Chiclayo","Av. La Marina 883, Arequipa",927388793,Fuerza de ventas,Valeria Gomez,VEN4109
+AFF00410,Distribuidora Rojas,20356251600,RUC20,Distribuidora Rojas S.A.C.,jorge.silva@empresa.pe,"Av. Angamos 372, Cusco","Av. Javier Prado 701, Piura",950940562,Call Center,Miguel Rodriguez,VEN4677
+AFF00411,Importaciones Silva,20922620206,RUC20,Importaciones Silva S.A.C.,fernando.castro@corp.com,"Av. Angamos 892, Chiclayo","Av. Universitaria 845, Trujillo",943925063,Evento Comercial,Pedro Castro,VEN5045
+AFF00412,Tecnologia Diaz,20509975182,RUC20,Tecnologia Diaz S.A.C.,camila.morales@gmail.com,"Av. Benavides 996, Cusco","Av. Angamos 232, Arequipa",904684703,Marketplace,Sofia Vargas,VEN5523
+AFF00413,Soluciones Diaz,20280547136,RUC20,Soluciones Diaz S.A.C.,valeria.rojas@corp.com,"Av. Angamos 395, Piura","Av. Colonial 113, Piura",907570041,Web,Valeria Flores,VEN5076
+AFF00414,Logistica Rodriguez,20798097304,RUC20,Logistica Rodriguez S.A.C.,jorge.gutierrez@empresa.pe,"Av. La Marina 296, Trujillo","Av. Colonial 463, Chiclayo",942022360,Call Center,Daniela Castro,VEN2540
+AFF00415,Digital Diaz,20280560090,RUC20,Digital Diaz S.A.C.,diego.castro@empresa.pe,"Av. Javier Prado 453, Arequipa","Av. Benavides 472, Piura",923895587,Evento Comercial,Valeria Perez,VEN3908
+AFF00416,Importaciones Diaz,20180059983,RUC20,Importaciones Diaz S.A.C.,valeria.gomez@corp.com,"Av. La Marina 304, Cusco","Av. Brasil 417, Piura",999953415,Referido,Camila Sanchez,VEN5034
+AFF00417,Distribuidora Mendoza,15194700948,RUC15,Distribuidora Mendoza S.A.C.,maria.silva@corp.com,"Av. Angamos 511, Trujillo","Av. Colonial 377, Cusco",972643443,Call Center,Luis Sanchez,VEN7370
+AFF00418,Comercial Rojas,15472608108,RUC15,Comercial Rojas S.A.C.,lucia.sanchez@gmail.com,"Av. Arequipa 720, Cusco","Av. Brasil 820, Piura",908875136,Web,Diego Morales,VEN2616
+AFF00419,Tecnologia Perez,15987022609,RUC15,Tecnologia Perez S.A.C.,pedro.mendoza@hotmail.com,"Av. Colonial 462, Cusco","Av. Brasil 861, Cusco",901268458,Marketplace,Maria Mendoza,VEN6074
+AFF00420,Inversiones Perez,10969408381,RUC10,Inversiones Perez S.A.C.,paula.ramirez@negocio.pe,"Av. La Marina 556, Lima","Av. Javier Prado 336, Arequipa",994139269,Call Center,Carlos Sanchez,VEN5666
+AFF00421,Logistica Gomez,20282738208,RUC20,Logistica Gomez S.A.C.,pedro.rodriguez@gmail.com,"Av. Brasil 177, Cusco","Av. La Marina 271, Chiclayo",982641509,Evento Comercial,Ana Vargas,VEN4096
+AFF00422,Tecnologia Rojas,10700182149,RUC10,Tecnologia Rojas S.A.C.,ana.castro@gmail.com,"Av. Brasil 476, Chiclayo","Av. Brasil 787, Chiclayo",970486215,Referido,Jorge Rodriguez,VEN1929
+AFF00423,Digital Perez,10645619311,RUC10,Digital Perez S.A.C.,sofia.perez@negocio.pe,"Av. Javier Prado 559, Chiclayo","Av. Arequipa 251, Lima",969962647,Marketplace,Jorge Perez,VEN9037
+AFF00424,Importaciones Flores,20296484822,RUC20,Importaciones Flores S.A.C.,lucia.castro@gmail.com,"Av. Angamos 714, Arequipa","Av. Arequipa 1041, Cusco",975248394,Call Center,Miguel Mendoza,VEN8546
+AFF00425,Logistica Rojas,20494361527,RUC20,Logistica Rojas S.A.C.,pedro.silva@negocio.pe,"Av. Colonial 728, Arequipa","Av. Angamos 389, Cusco",916387602,Alianza Bancaria,Camila Mendoza,VEN3567
+AFF00426,Soluciones Rodriguez,20351463627,RUC20,Soluciones Rodriguez S.A.C.,jose.sanchez@negocio.pe,"Av. Colonial 1059, Arequipa","Av. La Marina 1096, Trujillo",967560000,Evento Comercial,Jorge Diaz,VEN1864
+AFF00427,Importaciones Ramirez,15839212839,RUC15,Importaciones Ramirez S.A.C.,fernando.vargas@empresa.pe,"Av. Javier Prado 427, Arequipa","Av. La Marina 950, Lima",956154969,Fuerza de ventas,Diego Morales,VEN3402
+AFF00428,Comercial Vargas,15008447593,RUC15,Comercial Vargas S.A.C.,fernando.diaz@corp.com,"Av. Colonial 795, Lima","Av. Colonial 241, Arequipa",913319769,Referido,Lucia Vargas,VEN5789
+AFF00429,Comercial Vargas,20773946593,RUC20,Comercial Vargas S.A.C.,miguel.torres@empresa.pe,"Av. La Marina 206, Chiclayo","Av. Brasil 727, Trujillo",944077405,Web,Miguel Rojas,VEN1174
+AFF00430,Distribuidora Morales,20531436233,RUC20,Distribuidora Morales S.A.C.,daniela.castro@empresa.pe,"Av. Brasil 1101, Trujillo","Av. Universitaria 270, Cusco",990635188,Fuerza de ventas,Diego Rodriguez,VEN4980
+AFF00431,Distribuidora Gutierrez,10105200773,RUC10,Distribuidora Gutierrez S.A.C.,luis.rodriguez@gmail.com,"Av. Javier Prado 215, Chiclayo","Av. La Marina 508, Chiclayo",991704627,Call Center,Fernando Sanchez,VEN6249
+AFF00432,Comercial Gomez,20541961268,RUC20,Comercial Gomez S.A.C.,ana.vargas@hotmail.com,"Av. Brasil 639, Arequipa","Av. Brasil 353, Chiclayo",971872382,Call Center,Lucia Rojas,VEN9301
+AFF00433,Distribuidora Mendoza,20248756927,RUC20,Distribuidora Mendoza S.A.C.,luis.perez@gmail.com,"Av. Angamos 263, Chiclayo","Av. Benavides 124, Chiclayo",963796695,Marketplace,Luis Vargas,VEN6227
+AFF00434,Logistica Flores,15383345721,RUC15,Logistica Flores S.A.C.,camila.castro@negocio.pe,"Av. Benavides 1051, Cusco","Av. La Marina 390, Chiclayo",974013963,Fuerza de ventas,Fernando Mendoza,VEN8116
+AFF00435,Soluciones Vargas,20919204214,RUC20,Soluciones Vargas S.A.C.,lucia.ramirez@corp.com,"Av. Benavides 986, Cusco","Av. La Marina 1098, Chiclayo",909034229,Evento Comercial,Miguel Torres,VEN4545
+AFF00436,Importaciones Flores,15496336655,RUC15,Importaciones Flores S.A.C.,diego.morales@corp.com,"Av. Benavides 229, Lima","Av. Benavides 857, Cusco",929699694,Referido,Camila Gutierrez,VEN6582
+AFF00437,Comercial Flores,20769975976,RUC20,Comercial Flores S.A.C.,sofia.vargas@corp.com,"Av. Javier Prado 886, Arequipa","Av. Colonial 266, Piura",946892477,Referido,Paula Mendoza,VEN3344
+AFF00438,Retail Torres,15802638412,RUC15,Retail Torres S.A.C.,diego.vargas@hotmail.com,"Av. Javier Prado 705, Chiclayo","Av. Arequipa 499, Piura",972748021,Fuerza de ventas,Diego Diaz,VEN1472
+AFF00439,Tecnologia Torres,20643794314,RUC20,Tecnologia Torres S.A.C.,diego.gomez@corp.com,"Av. Benavides 683, Arequipa","Av. La Marina 761, Lima",918533756,Marketplace,Miguel Vargas,VEN6306
+AFF00440,Servicios Rodriguez,15167637057,RUC15,Servicios Rodriguez S.A.C.,jose.vargas@hotmail.com,"Av. Javier Prado 1170, Arequipa","Av. Brasil 288, Trujillo",993474556,Call Center,Luis Mendoza,VEN3539
+AFF00441,Comercial Perez,20884192265,RUC20,Comercial Perez S.A.C.,ana.sanchez@hotmail.com,"Av. Brasil 412, Arequipa","Av. Colonial 761, Cusco",976074665,Fuerza de ventas,Sofia Vargas,VEN4278
+AFF00442,Digital Ramirez,20024308583,RUC20,Digital Ramirez S.A.C.,jose.rojas@empresa.pe,"Av. Colonial 1146, Cusco","Av. La Marina 512, Piura",921836449,Marketplace,Carlos Mendoza,VEN9385
+AFF00443,Logistica Perez,15213192772,RUC15,Logistica Perez S.A.C.,pedro.mendoza@hotmail.com,"Av. Universitaria 544, Piura","Av. Arequipa 734, Lima",921347743,Evento Comercial,Valeria Flores,VEN3707
+AFF00444,Comercial Ramirez,15457690100,RUC15,Comercial Ramirez S.A.C.,ana.silva@negocio.pe,"Av. Angamos 426, Lima","Av. Arequipa 853, Arequipa",969732620,Fuerza de ventas,Carlos Ramirez,VEN5948
+AFF00445,Servicios Morales,10298829760,RUC10,Servicios Morales S.A.C.,paula.rodriguez@hotmail.com,"Av. Benavides 659, Trujillo","Av. Arequipa 1082, Lima",971060484,Fuerza de ventas,Carlos Gomez,VEN1721
+AFF00446,Comercial Sanchez,20072248028,RUC20,Comercial Sanchez S.A.C.,sofia.morales@gmail.com,"Av. Angamos 1100, Arequipa","Av. Arequipa 686, Trujillo",903853975,Referido,Fernando Gutierrez,VEN6681
+AFF00447,Tecnologia Mendoza,15144328745,RUC15,Tecnologia Mendoza S.A.C.,camila.castro@hotmail.com,"Av. Colonial 834, Chiclayo","Av. Benavides 1023, Piura",981058655,Evento Comercial,Luis Diaz,VEN3612
+AFF00448,Retail Sanchez,20182604150,RUC20,Retail Sanchez S.A.C.,maria.diaz@hotmail.com,"Av. Brasil 785, Cusco","Av. Javier Prado 766, Chiclayo",983958234,Evento Comercial,Carlos Ramirez,VEN2743
+AFF00449,Tecnologia Torres,10648810751,RUC10,Tecnologia Torres S.A.C.,jose.mendoza@negocio.pe,"Av. Universitaria 528, Piura","Av. Javier Prado 491, Lima",902286041,Referido,Luis Morales,VEN7602
+AFF00450,Distribuidora Perez,10633245460,RUC10,Distribuidora Perez S.A.C.,paula.perez@empresa.pe,"Av. Benavides 885, Piura","Av. Javier Prado 965, Chiclayo",958969397,Fuerza de ventas,Paula Flores,VEN8780
+AFF00451,Logistica Torres,15507794729,RUC15,Logistica Torres S.A.C.,ana.flores@corp.com,"Av. Angamos 294, Lima","Av. La Marina 157, Piura",945463960,Alianza Bancaria,Valeria Rojas,VEN2927
+AFF00452,Soluciones Perez,20514806469,RUC20,Soluciones Perez S.A.C.,luis.torres@negocio.pe,"Av. La Marina 871, Lima","Av. Universitaria 474, Arequipa",936824791,Web,Paula Vargas,VEN3162
+AFF00453,Tecnologia Castro,20960474783,RUC20,Tecnologia Castro S.A.C.,maria.castro@corp.com,"Av. Angamos 237, Lima","Av. Javier Prado 638, Chiclayo",934998115,Marketplace,Paula Perez,VEN4219
+AFF00454,Inversiones Perez,15655496510,RUC15,Inversiones Perez S.A.C.,pedro.rodriguez@empresa.pe,"Av. Arequipa 1144, Lima","Av. Javier Prado 1174, Chiclayo",925383242,Marketplace,Valeria Rodriguez,VEN8778
+AFF00455,Importaciones Torres,15403658115,RUC15,Importaciones Torres S.A.C.,luis.vargas@negocio.pe,"Av. Colonial 561, Trujillo","Av. Angamos 222, Cusco",903317348,Web,Luis Diaz,VEN3086
+AFF00456,Servicios Rojas,15678671527,RUC15,Servicios Rojas S.A.C.,daniela.diaz@gmail.com,"Av. La Marina 181, Trujillo","Av. Universitaria 905, Trujillo",948935339,Alianza Bancaria,Carlos Castro,VEN8991
+AFF00457,Tecnologia Mendoza,15785565713,RUC15,Tecnologia Mendoza S.A.C.,paula.flores@empresa.pe,"Av. Universitaria 1151, Arequipa","Av. Colonial 763, Arequipa",953385424,Marketplace,Luis Ramirez,VEN4085
+AFF00458,Soluciones Torres,20817263537,RUC20,Soluciones Torres S.A.C.,lucia.gomez@corp.com,"Av. Colonial 474, Chiclayo","Av. Benavides 867, Arequipa",937943201,Call Center,Valeria Sanchez,VEN7440
+AFF00459,Logistica Diaz,10082495854,RUC10,Logistica Diaz S.A.C.,miguel.perez@gmail.com,"Av. Benavides 995, Cusco","Av. Colonial 344, Arequipa",913808252,Evento Comercial,Daniela Sanchez,VEN2571
+AFF00460,Retail Flores,20628503624,RUC20,Retail Flores S.A.C.,sofia.torres@hotmail.com,"Av. La Marina 147, Piura","Av. Colonial 550, Arequipa",988269079,Referido,Miguel Mendoza,VEN8966
+AFF00461,Soluciones Torres,10082411212,RUC10,Soluciones Torres S.A.C.,valeria.castro@gmail.com,"Av. Javier Prado 936, Chiclayo","Av. Benavides 1006, Arequipa",973635284,Evento Comercial,Jorge Vargas,VEN9584
+AFF00462,Soluciones Flores,15346863766,RUC15,Soluciones Flores S.A.C.,jorge.rodriguez@empresa.pe,"Av. Angamos 661, Arequipa","Av. Universitaria 572, Cusco",964092648,Call Center,Jorge Torres,VEN6655
+AFF00463,Digital Sanchez,15347902239,RUC15,Digital Sanchez S.A.C.,paula.rodriguez@corp.com,"Av. Brasil 174, Cusco","Av. Colonial 198, Arequipa",909060094,Referido,Lucia Torres,VEN3320
+AFF00464,Importaciones Torres,15292352006,RUC15,Importaciones Torres S.A.C.,lucia.ramirez@gmail.com,"Av. Brasil 257, Lima","Av. Javier Prado 651, Arequipa",957531517,Referido,Paula Castro,VEN3814
+AFF00465,Soluciones Vargas,15505010118,RUC15,Soluciones Vargas S.A.C.,camila.diaz@hotmail.com,"Av. Javier Prado 608, Arequipa","Av. Arequipa 237, Cusco",912547578,Call Center,Miguel Vargas,VEN9514
+AFF00466,Distribuidora Silva,15758429181,RUC15,Distribuidora Silva S.A.C.,ana.torres@empresa.pe,"Av. Javier Prado 944, Cusco","Av. Angamos 713, Trujillo",904727745,Evento Comercial,Luis Diaz,VEN3291
+AFF00467,Comercial Torres,20731992373,RUC20,Comercial Torres S.A.C.,pedro.vargas@hotmail.com,"Av. Javier Prado 705, Trujillo","Av. Arequipa 817, Cusco",998802850,Evento Comercial,Jose Castro,VEN8855
+AFF00468,Logistica Castro,10319191720,RUC10,Logistica Castro S.A.C.,pedro.sanchez@empresa.pe,"Av. Benavides 810, Piura","Av. Colonial 683, Trujillo",905144707,Marketplace,Camila Perez,VEN9289
+AFF00469,Inversiones Torres,10918377617,RUC10,Inversiones Torres S.A.C.,pedro.gomez@gmail.com,"Av. Arequipa 720, Lima","Av. La Marina 498, Cusco",954815290,Fuerza de ventas,Jorge Ramirez,VEN3677
+AFF00470,Logistica Ramirez,10240499404,RUC10,Logistica Ramirez S.A.C.,diego.diaz@corp.com,"Av. Colonial 768, Piura","Av. La Marina 1165, Chiclayo",925820435,Call Center,Camila Silva,VEN7630
+AFF00471,Retail Rojas,10938112782,RUC10,Retail Rojas S.A.C.,jose.mendoza@empresa.pe,"Av. Angamos 918, Cusco","Av. Colonial 712, Lima",926967904,Call Center,Maria Morales,VEN3523
+AFF00472,Soluciones Diaz,15409128495,RUC15,Soluciones Diaz S.A.C.,jorge.castro@hotmail.com,"Av. Colonial 426, Piura","Av. Colonial 871, Lima",910714897,Marketplace,Sofia Ramirez,VEN3488
+AFF00473,Servicios Perez,10011936835,RUC10,Servicios Perez S.A.C.,ana.rodriguez@corp.com,"Av. Javier Prado 180, Piura","Av. Arequipa 493, Arequipa",988422806,Web,Valeria Flores,VEN2064
+AFF00474,Logistica Flores,15626606608,RUC15,Logistica Flores S.A.C.,lucia.morales@corp.com,"Av. Universitaria 701, Chiclayo","Av. Angamos 956, Arequipa",978624700,Fuerza de ventas,Paula Gutierrez,VEN3419
+AFF00475,Logistica Sanchez,10917233244,RUC10,Logistica Sanchez S.A.C.,valeria.mendoza@gmail.com,"Av. Colonial 420, Cusco","Av. Brasil 806, Lima",908838497,Evento Comercial,Pedro Mendoza,VEN6301
+AFF00476,Logistica Mendoza,15139439560,RUC15,Logistica Mendoza S.A.C.,lucia.ramirez@empresa.pe,"Av. La Marina 186, Arequipa","Av. Brasil 1150, Piura",942210033,Alianza Bancaria,Daniela Gomez,VEN7111
+AFF00477,Comercial Vargas,15048523675,RUC15,Comercial Vargas S.A.C.,jorge.mendoza@corp.com,"Av. Universitaria 1034, Lima","Av. Universitaria 781, Lima",946748996,Web,Pedro Castro,VEN6163
+AFF00478,Logistica Torres,20228886530,RUC20,Logistica Torres S.A.C.,sofia.perez@negocio.pe,"Av. Arequipa 980, Lima","Av. Javier Prado 660, Piura",985459763,Alianza Bancaria,Sofia Silva,VEN1838
+AFF00479,Distribuidora Sanchez,15926212953,RUC15,Distribuidora Sanchez S.A.C.,pedro.perez@hotmail.com,"Av. Benavides 142, Lima","Av. La Marina 628, Arequipa",966492109,Referido,Daniela Gomez,VEN9885
+AFF00480,Logistica Flores,20509880277,RUC20,Logistica Flores S.A.C.,miguel.rodriguez@gmail.com,"Av. Benavides 1146, Lima","Av. Benavides 669, Lima",930185209,Evento Comercial,Maria Gutierrez,VEN2415
+AFF00481,Retail Gutierrez,10135619733,RUC10,Retail Gutierrez S.A.C.,jorge.gutierrez@negocio.pe,"Av. Brasil 443, Arequipa","Av. Benavides 237, Chiclayo",926947361,Fuerza de ventas,Daniela Gomez,VEN1596
+AFF00482,Servicios Diaz,15150633703,RUC15,Servicios Diaz S.A.C.,fernando.gomez@corp.com,"Av. Javier Prado 378, Cusco","Av. Benavides 797, Lima",960833828,Fuerza de ventas,Jose Silva,VEN5918
+AFF00483,Tecnologia Castro,20912313405,RUC20,Tecnologia Castro S.A.C.,luis.vargas@gmail.com,"Av. Arequipa 683, Trujillo","Av. La Marina 290, Arequipa",996830238,Web,Valeria Morales,VEN4478
+AFF00484,Inversiones Gutierrez,20822855885,RUC20,Inversiones Gutierrez S.A.C.,valeria.mendoza@gmail.com,"Av. Universitaria 960, Lima","Av. Colonial 651, Chiclayo",900951443,Alianza Bancaria,Valeria Gomez,VEN2751
+AFF00485,Importaciones Rodriguez,15198231971,RUC15,Importaciones Rodriguez S.A.C.,carlos.vargas@corp.com,"Av. Brasil 935, Lima","Av. Universitaria 484, Cusco",950261534,Alianza Bancaria,Pedro Morales,VEN7742
+AFF00486,Importaciones Diaz,20228146494,RUC20,Importaciones Diaz S.A.C.,pedro.morales@hotmail.com,"Av. Javier Prado 609, Arequipa","Av. Arequipa 572, Arequipa",977612956,Marketplace,Miguel Morales,VEN2814
+AFF00487,Importaciones Torres,20012177834,RUC20,Importaciones Torres S.A.C.,miguel.vargas@negocio.pe,"Av. Colonial 485, Chiclayo","Av. Brasil 1103, Cusco",994241787,Alianza Bancaria,Pedro Silva,VEN5736
+AFF00488,Soluciones Morales,10481240755,RUC10,Soluciones Morales S.A.C.,camila.ramirez@empresa.pe,"Av. Benavides 899, Trujillo","Av. La Marina 1083, Arequipa",941763956,Web,Sofia Vargas,VEN2799
+AFF00489,Soluciones Gutierrez,15756267705,RUC15,Soluciones Gutierrez S.A.C.,maria.torres@corp.com,"Av. La Marina 1117, Piura","Av. Arequipa 405, Lima",936550113,Evento Comercial,Valeria Ramirez,VEN7960
+AFF00490,Comercial Silva,15621486504,RUC15,Comercial Silva S.A.C.,pedro.mendoza@empresa.pe,"Av. Colonial 1065, Arequipa","Av. Colonial 1109, Arequipa",945618282,Call Center,Sofia Flores,VEN9765
+AFF00491,Digital Mendoza,20069417202,RUC20,Digital Mendoza S.A.C.,daniela.gomez@negocio.pe,"Av. Brasil 291, Trujillo","Av. Brasil 343, Lima",987567065,Marketplace,Miguel Sanchez,VEN1104
+AFF00492,Logistica Rojas,15824305924,RUC15,Logistica Rojas S.A.C.,camila.mendoza@hotmail.com,"Av. Arequipa 299, Chiclayo","Av. Arequipa 663, Arequipa",911771214,Marketplace,Camila Gutierrez,VEN8364
+AFF00493,Inversiones Perez,10607737784,RUC10,Inversiones Perez S.A.C.,luis.silva@hotmail.com,"Av. Colonial 171, Piura","Av. La Marina 960, Lima",901044617,Marketplace,Lucia Vargas,VEN9697
+AFF00494,Distribuidora Ramirez,20899819559,RUC20,Distribuidora Ramirez S.A.C.,daniela.rodriguez@corp.com,"Av. Brasil 141, Arequipa","Av. Angamos 705, Cusco",974057107,Alianza Bancaria,Fernando Ramirez,VEN2854
+AFF00495,Retail Rojas,20495715521,RUC20,Retail Rojas S.A.C.,ana.rojas@gmail.com,"Av. Colonial 1175, Piura","Av. Javier Prado 631, Trujillo",931148282,Marketplace,Luis Torres,VEN2464
+AFF00496,Comercial Gutierrez,20144607469,RUC20,Comercial Gutierrez S.A.C.,diego.perez@gmail.com,"Av. Arequipa 162, Lima","Av. Colonial 437, Chiclayo",985019075,Referido,Ana Gutierrez,VEN1937
+AFF00497,Retail Silva,20767936752,RUC20,Retail Silva S.A.C.,valeria.ramirez@hotmail.com,"Av. Benavides 688, Cusco","Av. Javier Prado 408, Arequipa",982603040,Alianza Bancaria,Lucia Gomez,VEN1800
+AFF00498,Tecnologia Rojas,10683607213,RUC10,Tecnologia Rojas S.A.C.,maria.torres@hotmail.com,"Av. Colonial 856, Chiclayo","Av. Arequipa 849, Trujillo",987307602,Call Center,Daniela Rodriguez,VEN8537
+AFF00499,Inversiones Ramirez,20397798510,RUC20,Inversiones Ramirez S.A.C.,ana.mendoza@corp.com,"Av. Javier Prado 1183, Chiclayo","Av. Arequipa 635, Chiclayo",979654821,Marketplace,Maria Silva,VEN4075
+AFF00500,Comercial Torres,20632614675,RUC20,Comercial Torres S.A.C.,valeria.castro@negocio.pe,"Av. La Marina 854, Chiclayo","Av. Angamos 538, Lima",937088293,Referido,Valeria Rodriguez,VEN7122
